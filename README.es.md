@@ -4,6 +4,8 @@
 
 Le Matt Ansatz Di Ego · Edición 1.28 · 29 de diciembre de 2026 · [English version](README.md)
 
+DOI: [10.5281/zenodo.25770938](https://doi.org/10.5281/zenodo.25770938)
+
 > ¿Cuál es mi escala ante la totalidad?
 
 El libro parte de un par: una identidad y su reflejo. Las dos expresiones se diferencian solo por el espacio que habitan, y queda abierta la pregunta de cuál dio origen a la otra. Desde esa diferencia mínima el libro construye el cierre, la herencia y la escala, y con ellos lee la materia, la aritmética y la gravedad.
@@ -48,6 +50,10 @@ La nota editorial de la p. 65 describe la participación de la inteligencia arti
 ## Fuente
 
 [`source/es`](source/es) y [`source/en`](source/en) contienen la fuente editable en XeLaTeX de cada edición, con sus letras y su guion de compilación.
+
+## Citar
+
+Le Matt Ansatz Di Ego (2026). *The Horizon of Existence: From Uncertainty to Singularity* (Edición 1.28, en inglés y español). Zenodo. https://doi.org/10.5281/zenodo.25770938
 
 ## Derechos
 

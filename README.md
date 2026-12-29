@@ -4,6 +4,8 @@
 
 Le Matt Ansatz Di Ego · Edition 1.28 · 29 December 2026 · [Versión en español](README.es.md)
 
+DOI: [10.5281/zenodo.25770938](https://doi.org/10.5281/zenodo.25770938)
+
 > What is my scale before the totality?
 
 The book begins with a pair: one identity and its reflection. The two expressions differ only in the space they inhabit, and the question of which gave rise to the other stays open. From that minimal difference the book builds closure, inheritance and scale, and with them it reads matter, arithmetic and gravity.
@@ -48,6 +50,10 @@ The editorial note on p. 65 describes the part artificial intelligence took in t
 ## Source
 
 [`source/en`](source/en) and [`source/es`](source/es) hold the editable XeLaTeX source of each edition, with its fonts and build script.
+
+## Cite
+
+Le Matt Ansatz Di Ego (2026). *The Horizon of Existence: From Uncertainty to Singularity* (Edition 1.28). Zenodo. https://doi.org/10.5281/zenodo.25770938
 
 ## Rights
 
