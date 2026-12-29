@@ -1,0 +1,64 @@
+\pagina{42}{V}{La organización de la materia}{{92}{503.3}}{8}
+
+\titulo{82.3}{Cuándo se pueden leer juntos}
+
+\entrada[tinta]{109.9}{14.12}{17.8}{Se toma un protón y un neutrón. La lista de componentes se conserva al
+cambiar el canal de espín. ¿Qué registro de la pareja permite distinguir los
+dos resultados?}
+
+\cuerpo{12.23}{15.9}\y{168.7}
+
+Para un sistema formado por $Z$ protones y $N$ neutrones, la nota \es{Leer juntos}
+propone una firma numérica
+
+\ecu{206.1}{P(Z, N)=15^Z7^N=3^Z5^Z7^N.}
+
+\y{227.5}
+
+La factorización única recupera exactamente $Z$ y $N$. Al construir la entrada
+se omitieron los estados y las relaciones internas. El producto conserva todas
+las cantidades. Como en el ejemplo de los signos de la p. \pr{13}, queda abierta la
+relación entre los componentes.
+
+\seccion{310.8}{14.01}{El mismo inventario admite dos canales}
+
+\y{334.9}
+
+Para $p+n$, la firma es $105$. El canal triplete, de espín total $S=1$, admite
+el deuterón ligado. El singlete, con $S=0$, presenta un estado virtual cerca
+del umbral. La firma que solo conoce las multiplicidades asigna el mismo
+número a ambos. En una prueba por canales, esa igualdad obliga a ampliar la
+descripción. La conexión entre orientación relacional y espín físico requiere
+su propia regla.
+
+\seccion{449.9}{14.01}{La regla escrita $\mathbf{y}$ la regla ensayada}
+
+\caja{462.3}{92.7}{103.4}{501.5}{\lb{Hipótesis R1.} La nota propone que dos firmas distintas con orientaciones
+paralelas cierran un par y que un par de ese tipo basta para ligar el sistema. También propone orientaciones opuestas para componentes idénticas
+en un mismo estado.}
+
+\cuerpo{12.23}{15.9}\y{541.7}
+
+\lb{Implementación.} Para $Z+N\ge2$ la función ensayada devuelve
+
+\ecu{563.1}{F_1(Z, N)=\mathbf{1}_{\{Z\ge1, \ N\ge1\}}.}
+
+\y{584.6}
+
+La función pregunta por la presencia de los dos tipos de componente. Los
+datos de orientación entran en la regla siguiente, R2 (p. \pr{44}). Las páginas que
+siguen valoran la regla ejecutada para el estado fundamental. La comparación
+de canales anterior es una prueba diferente.
+
+\seccion{667.8}{14.01}{Hasta dónde llega el producto}
+
+\y{691.9}
+
+$105$ queda fuera de la sucesión $2^h-1$, pues $106$ está entre $2^6$ y $2^7$. Todo producto de dos o más firmas mayores que uno es compuesto. Ese rasgo deja sin
+distinguir al deuterón del tritio, cuya firma $735$ también es compuesta. Evaluar la estabilidad beta exige considerar las transformaciones disponibles.
+
+\cuerpo{9.61}{12.5}\y{763.8}
+
+\tono{gris}{\lb{Fuentes} \pal{\es{Leer juntos}}\pal{, 14 de diciembre de 2026. Función} regla\_R1 \pal{del verificador original. E9 para}}
+
+\nota{776.3}{9.61}{12.1}{los canales de espín y E10 para los estados fundamentales.}

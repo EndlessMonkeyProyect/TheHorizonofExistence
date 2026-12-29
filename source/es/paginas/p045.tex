@@ -1,0 +1,62 @@
+\pagina{45}{VI}{El laboratorio aritmético}{{92}{503.3}}{8}
+
+\titulo{82.3}{Cuánta diferencia se recupera}
+
+\cuerpo{12.23}{15.9}\y{108}
+
+La rama aritmética introdujo una manera de medir la novedad para una pregunta fija. Al volver con ella al tetraedro se puede separar el hecho de disponer de la quinta dirección del tiempo que tarda un estado en ajustarse a lo
+que se le pide.
+
+\cuerpo{11.74}{15.9}\y{176.7}
+
+\tono{verde}{\lb{Proposición 10. Recuperación por proyección.}} Para una consulta $q$ y subespacios cerrados $V\quad\subseteq V'$ de un espacio de Hilbert, sean $u=q-\Pi_Vq$,
+
+\cuerpo{12.23}{15.9}\y{209.9}
+
+$Q=\| u\| ^2>0$ y $Q'=\| q-\Pi_{V'}q\| ^2$. Si $Z=V'\cap V^{\perp}$, se tiene
+
+\ecu{241}{\eta=\frac{Q-Q'}{Q}=\frac{\| \Pi_Zu\| ^2}{Q}\in[0, 1].}
+
+\y{272.7}
+
+\es{Demostración.} La suma ortogonal $V'=V\oplus Z$ da $u=\Pi_Zu+(q-\Pi_{V'}q)$. Basta
+sumar las normas cuadradas.\fin
+
+\y{309.6}
+
+En el tetraedro $V=\mathcal{A}$ y $V'=\mathbb{R}^5$. Si $\delta\ne0$ se recupera todo el residuo de
+tamaño cuadrado $4\delta^2/5$. Si $\delta=0$ la pregunta ya estaba resuelta y el cociente
+queda indefinido.
+
+\seccion{377}{14.01}{De una ampliación $\mathbf{a}$ una cadena}
+
+\y{401.1}
+
+Mientras el error sea positivo, $Q_{k+1}=Q_k(1-\eta_k)$. Si alguna fracción vale uno
+hay cierre finito. Si todas son menores que uno,
+
+\ecu{438.4}{Q_K=Q_0\prod_{k<K}(1-\eta_k), \qquad Q_K\longrightarrow0\quad\iff\quad\sum_k\eta_k=\infty.}
+
+\y{469.7}
+
+En efecto, $-\log(1-x)\ge x$ para $0\le x<1$. Si la serie de fracciones converge, eventualmente $x=\eta_k\le1/2$ y $-\log(1-x)\le2x$. En ese caso la suma
+logarítmica es finita y el producto conserva un valor positivo.
+
+\seccion{537}{14.01}{Qué hereda un primo}
+
+\y{561.1}
+
+En $L^2((0, \infty), \mathrm{d}t/t^2)$, sean $\chi=\mathbf{1}_{[1,\infty)}$, $e_d(t)=\{t/d\}$ la parte fraccionaria y
+$V(S)=\text{span}\{e_d\colon d\mid\prod_{p\in S}p\}$. Con $S$ finito de primos y $p\notin S$, se incorpora la
+copia $T_pV(S)$, donde $T_pf(t)=f(t/p)$. Cada divisor nuevo es $pd$ y el cambio
+
+\y{612.7}
+
+$t=ps$ da $\|T_pf\|^2=\| f\| ^2/p$.
+
+\y{634.2}
+
+Queda por ver si heredar un divisor ayuda siempre a recuperar el siguiente.
+
+\nota{763.8}{9.61}{12.5}{\textbf{Fuentes} T.1–HC v2.3, §§3, 6 y 11. Nota MG–04, §1. MG–04 ER1, §§1 y 8. El conjunto vacío
+incluye el divisor 1.}

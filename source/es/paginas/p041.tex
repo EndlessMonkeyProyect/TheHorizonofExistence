@@ -1,0 +1,65 @@
+\pagina{41}{V}{La organización de la materia}{{92}{503.3}}{8}
+
+\titulo{82.3}{Cuánto cuesta recuperar una huella}
+
+\entrada[tinta]{109.9}{14.12}{17.8}{Se conserva el resto de una división entre $73$. ¿Es posible averiguar, con
+ese único dato, el resto que habría dejado la división entre $7$?}
+
+\cuerpo{12.23}{15.9}\y{150.9}
+
+Los enteros $1$ y $74$ coinciden módulo $73$. Módulo $7$ devuelven $1$ y $4$. Conservar
+el resto módulo $511$ resuelve las dos preguntas. Como en la caja de la p. \pr{16}, la
+lectura más fina permite recuperar la heredada.
+
+\y{203.7}
+
+\tono{verde}{\lb{Proposición. Costo de recuperar un resto.}} Sean $N, D\ge1$ enteros. Para $z\in\mathbb{Z}$
+se conoce $z\text{ mod }N$ y se quiere $z\text{ mod }D$. La cantidad de respuestas posibles
+$m$ y el mínimo de bits adicionales de longitud fija $b$ son
+
+\ecu{262.3}{m=\frac{D}{\text{mcd}(N, D)}, \qquad b=\lceil\log_2m\rceil.}
+
+\y{294.4}
+
+\es{Demostración.} Conocido el resto $r$, los candidatos son $r+kN$. Dos índices
+$k, l$ producen el mismo resto módulo $D$ cuando $D\mid(k-l)N$, o sea, cuando
+$D/$ mcd$(N, D)$ divide a $k-l$. Quedan exactamente $m$ clases. El teorema 3 de
+la p. \pr{15} da el costo.\fin
+
+\seccion{368.9}{14.01}{La misma cuenta en dos niveles}
+
+\tabla{375.8}{92}{10.2}{15.3}{2.4}{3.7}{@{}w{l}{129.5bp}@{\hspace{37.9bp}}w{r}{47.5bp}@{\hspace{37.9bp}}w{r}{51.6bp}@{\hspace{37.9bp}}w{r}{12.3bp}@{\hspace{37.9bp}}w{r}{18.9bp}@{}}{%
+\cb{Pregunta} & \cb{Módulo $N$} & \cb{Objetivo $D$} & \cb{$m$} & \cb{Bits} \\\midrule
+Recuperar lo heredado en $9$ & 511 & 7 & 1 & 0 \\
+Recuperar el resto módulo $3$ & 511 & 3 & 3 & 2 \\
+Guardar solo el factor nuevo & 73 & 7 & 7 & 3 \\
+Completar el nivel $9$ & 7 & 511 & 73 & 7 \\
+Completar el nivel $6$ & 21 & 63 & 3 & 2 \\}
+
+\nota{494.3}{10.25}{12.9}{El primer módulo define el dato disponible y el segundo, la pregunta.}
+
+\y{515.3}
+
+La tabla de la p. \pr{30} ordena niveles consecutivos. La herencia sigue a los divisores del índice. Por eso $511$ permite recuperar el resto módulo $7$ y deja
+abiertos los tres restos módulo $3$. En general, como $M_{h+1}=2M_h+1$, dos
+complementos consecutivos son coprimos.
+
+\y{584}
+
+En $h=6$, conocer $r=z\text{ mod }21$ deja tres respuestas módulo $63$, a saber,
+$r, \ r+21, \ r+42$. Distinguirlas requiere dos bits de longitud fija. Para responder
+si se realizó la primera basta un bit. La multiplicidad de un factor y la cantidad
+de bits responden a preguntas distintas.
+
+\seccion{658.5}{14.01}{Qué debe sobrevivir al paso siguiente}
+
+\y{679.7}
+
+En el registro módulo $511$, multiplicar por $2$ conserva las siete distinciones
+módulo $7$, pues $2$ tiene inverso módulo $7$. Multiplicar por $7$ lleva esas siete
+respuestas a cero. Ambas operaciones admiten actualización exacta del resto.
+Solo la primera permite reconstruir la respuesta previa a partir de su nuevo
+resto módulo $7$.
+
+\nota{762}{9.38}{11.9}{\textbf{Fuentes} Teoremas 2 y 3. \es{Laboratorio del cubo de espejos}, acta fundacional del 23 de octubre de
+2026, §§2 y 4, R–01. La deducción para módulos arbitrarios es de esta edición.}

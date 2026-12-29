@@ -1,0 +1,55 @@
+\pagina{54}{VIII}{Campo y referencia}{{92}{503.3}}{8}
+
+\titulo{82.3}{Diez lecturas para recuperar el campo}
+
+\cuerpo{12.23}{15.9}\y{108}
+
+\tono{verde}{\lb{Teorema 13. Reconstrucción cuadrática.}} Sea $f(p)=b+g\cdot p+\frac{1}{2}p^{\mathsf{T}}Hp$ en tres
+variables, $H=H^{\mathsf{T}}$. A los vértices $ts_i$ de la página \pr{24} y al centro agréguense
+los cinco puntos
+
+\ecu{159}{te_1, \quad-te_1, \quad te_2, \quad-te_2, \quad te_3,}
+
+\y{178.3}
+
+donde $e_j$ son los vectores coordenados y $t>0$. Estos cinco puntos son cinco de
+los seis puntos medios de las aristas. Las diez lecturas determinan de manera
+única todos los coeficientes. Cinco lecturas escalares lineales adicionales son
+el mínimo para reconstruir cualquier cuadrática a partir de las cinco iniciales.
+
+\y{247}
+
+\es{Demostración.} El centro da $b$. Sean $u_j^{\pm}=f(\pm te_j)$. Para $j=1, 2$ se separan la
+parte par y la impar mediante reflexión,
+
+\ecu{292.9}{H_{jj}=\frac{u_j^++u_j^{-}-2b}{t^2}, \qquad g_j=\frac{u_j^+-u_j^{-}}{2t}.}
+
+\y{317}
+
+La quinta lectura ya suministró la traza. En consecuencia,
+
+\ecu{338.4}{H_{33}=-2\delta/t^2-H_{11}-H_{22}, \qquad g_3=(u_3^+-b-t^2H_{33}/2)/t.}
+
+\y{359.9}
+
+En los cuatro vértices se cumple $s_{ij}s_{ik}=s_{il}$ para índices $j, k, l$ distintos, porque el producto de los tres signos vale uno. Multiplicar las lecturas de los
+vértices por esos signos y sumar da
+
+\ecu{423.1}{k_l=\frac{1}{4t}\sum_{i=1}^4s_{il}f(ts_i)=g_l+tH_{jk}.}
+
+\y{453.5}
+
+Los términos constantes y diagonales desaparecen al sumar los signos. Las
+columnas de $S$ son ortogonales, de modo que queda la componente lineal
+indicada y un único término mixto. Así $H_{jk}=(k_l-g_l)/t$.
+
+\y{506.3}
+
+Se han recuperado una constante, tres componentes de gradiente y seis componentes independientes de $H$. El espacio de cuadráticas de grado a lo sumo
+dos tiene dimensión diez. Menos de diez evaluaciones escalares lineales tienen núcleo no trivial por rango y nulidad. La construcción alcanza esa cota.\fin
+
+\figura{572}{92}{p054.pdf}
+
+\nota{695.9}{10.25}{13.4}{\textbf{Figura 8.} El valor en $-te_3$ se puede reservar como control. Debe valer $2b+t^2H_{33}-u_3^+$. La
+prueba supone datos exactos. Con ruido, la discrepancia en el punto reservado proporciona
+un control de la reconstrucción.}

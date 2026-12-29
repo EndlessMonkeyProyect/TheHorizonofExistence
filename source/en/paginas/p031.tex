@@ -1,0 +1,71 @@
+\pagina{31}{V}{The organization of matter}{{95.4}{499.9}}{8}
+
+\titulo{82.3}{What is inherited at each level}
+
+\cuerpo{12.03}{15.7}\y{108}
+
+$M_0=0$ and $M_1=1$ come before the primes. The electron contributes the first prime,
+$M_2=3$. The proton brings together that three and the five in $M_4=15$. How is what is inherited
+distinguished from what first appears?
+
+\cuerpo{12.03}{15.6}\y{160}
+
+\tono{verde}{\lb{Definition.}} For $h\ge2$, the inheritance is $H_h=\operatorname{lcm}_{d|h, 1\le d<h}M_d$, with $M_d=
+2^d-1$. A prime of $M_h$ is \es{primitive} if it appears for the first time at $h$. The others
+are \es{inherited}. There is \es{reinforcement} when the exponent of an inherited prime exceeds
+the one it has in $H_h$.
+
+\cuerpo{11.55}{15}\y{227.6}
+
+\tono{verde}{\lb{Proposition B. Arithmetic classification.}} \es{Compositional closure} brings together
+inherited and primitive primes. It occurs exactly when $h$ is composite and $h\ne6$.
+The first cases are $4, 8, 9, 10, 12, 14, 15, 16$.
+
+\cuerpo{12.03}{15.7}
+
+\y{279.5}
+
+\es{Proof.} If $1<d<h$ divides $h$, then $M_d\mid M_h$ by the factorization
+of $(2^d)^{h/d}-1$. Conversely, if a prime divides $M_k$ and $M_h$ with $k<h$, the order
+of $2$ modulo that prime divides both indices. It is greater than one and less
+than $h$, so $h$ is composite. This also proves that every inherited prime
+divides $H_h$.
+
+\cuerpo{12.03}{15.6}\y{362.8}
+
+By Zsigmondy (E6), $2^h-1$ has a primitive prime except at $h=6$. The other
+exception, at $h=2$, would require $2+1$ to be a power of two. In $63=3^2\cdot7$
+both primes are inherited.\fin
+
+\seccion{419.9}{13.78}{Five genealogical classes}
+
+\tabla{429.2}{95.4}{9.3}{11.6}{2.6}{5.4}{@{}w{l}{109.2bp}@{\hspace{12.8bp}}P{150.7bp}@{\hspace{28.4bp}}w{l}{100.6bp}@{}}{%
+\cb{Class} & \cb{Condition} & \cb{Indices} \\\midrule
+Root & Prime index, $H_h$ = 1. & 2, 3, 5, 7, 11, 13, 17, 19 \\\hueco{2.3}
+First generative closure & First case with inheritance and prime novelty. & 4 \\\hueco{2.2}
+Inherited extension & Inheritance with new primes and inherited multiplicities intact. & 8, 9, 10, 12, 14, 15, 16 \\\hueco{2.3}
+Resonant recombination & Reinforcement of an inherited factor as the only novelty. & 6 \\\hueco{2.2}
+Mixed extension & New primes and reinforcement. & 18, 20 \\}
+
+\nota{570.9}{9.15}{11.5}{Indices up to $h$= 20.}
+
+\seccion{591.1}{13.78}{The case that distinguishes the rules}
+
+\y{611.7}
+
+At $h=11$, the only positive proper divisor is $1$. Hence $H_{11}=M_1=1$. Since
+the order of $2$ modulo $23$ and modulo $89$ divides $11$ and exceeds one, it is $11$
+in both cases.
+
+\y{663.7}
+
+“Novelty must be assessed by its primitive factors, not by the primality of the complete number.” Thus $2047=23\cdot89$ is a root with two primitive
+primes. By contrast, $H_6=21$ and $M_6/H_6=3$ reinforces the three.
+
+\cuerpo{12.03}{15.7}\y{715.6}
+
+The 16 reappears in the sixteen signatures of p. \pr{19}. The next step is to relate the states and the operations of both constructions.
+
+\nota{751.8}{9.45}{12.2}{\textbf{Sources} MG–01, theorem B. E6. \es{Economía hereditaria y novedad prima. Genealogía de cierres
+en la secuencia} $M_n=2^n-1$, v2.0.0, August 2026, §§3–12. Application to index 11 in this
+edition.}

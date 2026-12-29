@@ -1,0 +1,55 @@
+\pagina{17}{III}{Dimension, scale and time}{{92}{503.3}}{8}
+
+\titulo{82.3}{When another dimension is needed}
+
+\entrada[tinta]{109.9}{14.12}{17.8}{A reference can remain valid for all the earlier questions and prove insufficient for a single new one.}
+
+\cuerpo{12.23}{15.9}\y{150.9}
+
+The program speaks of dimension when a novelty needs an independent relation in order to be preserved. There is a precise realization of this
+idea in linear algebra. Let $A$ be a matrix of readings on $\mathbb{R}^n$ and $b$ a new
+row. The answer $bx$ is recoverable from $Ax$ exactly when
+
+\ecu{220.1}{\ker A\subseteq\text{ ker}b\quad\iff\quad b\in\text{ row}(A).}
+
+\y{246.7}
+
+\es{Proof.} If $Az=0$, the states $0, z$ have the same signature and must give the
+same value of $b$. Conversely, $Ax=Ay$ implies $x-y\in\ker A$, so that
+$bx=by$. The orthogonal complement of the kernel is the row space. Outside
+that space the added row raises the rank by one.\fin
+
+\seccion{329.9}{14.01}{A network that preserves differences}
+
+\y{354}
+
+Suppose $n$ nodes with real values and $c_0$ connected components. An incidence
+matrix $D$ records $x_i-x_j$ on each oriented edge. If $Dx=0$, the equality
+propagates along each path. There is one free constant per component
+and every choice of those constants belongs to the kernel. By rank and nullity,
+
+\ecu{423.2}{\operatorname{rank}D=n-c_0.}
+
+\y{444.6}
+
+An edge within a component reproduces the oriented sum of differences already available. An edge between components recovers a difference
+that was free until then. The argument also works over the field with two
+elements, where adding and subtracting are the same.
+
+\seccion{527.9}{14.01}{From rank to space}
+
+\y{552}
+
+A translated square is still flat. Now consider the
+square and its copy together. If the translation has a component
+perpendicular to the original plane, a vertex of the copy provides a third
+independent direction. The affine hull of the set goes from two
+dimensions to three. If the displacement is perpendicular and measures the same
+as the side, the eight vertices form a cube.
+
+\y{647.6}
+
+In the tetrahedron that follows, the points remain in the same space. What
+increases is the number of independent readings.
+
+\nota{763.8}{9.61}{12.5}{\textbf{Sources} Ontología de la aparición relacional, §12. Nueva exploración fundacional, pp. 3–6. T.1–HC v2.3, §1.}

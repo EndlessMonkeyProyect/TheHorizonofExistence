@@ -1,0 +1,56 @@
+\pagina{46}{VI}{The arithmetic laboratory}{{92}{503.3}}{8}
+
+\titulo{82.3}{One inheritance, two opposite effects}
+
+\cuerpo{12.23}{15.9}\y{108}
+
+To incorporate the prime $3$ after $2$, $e_3$ and $e_6$ are added to $e_1, e_2$. For $5$,
+$e_5$ and $e_{10}$ are added. In both cases the relative reduction of the error of
+approximation of $\chi$ is measured, with respect to what remains pending just before the step.
+
+\tabla{163.1}{92}{10.2}{15.3}{2.4}{3.7}{@{}w{l}{67.7bp}@{\hspace{44.1bp}}w{c}{128bp}@{\hspace{44.1bp}}w{c}{127.4bp}@{}}{%
+\cb{Incorporation} & \cb{From $e_1$} & \cb{After incorporating $2$} \\\midrule
+Prime $3$ & $[0.728466932;\ 0.728713016]$ & $[0.732666537;\ 0.734025638]$ \\
+Prime $5$ & $[0.677033193;\ 0.677264777]$ & $[0.642123214;\ 0.643557837]$ \\}
+
+\nota{248.5}{10.25}{13.5}{Rational intervals of the first certificate of ER1, rounded outwards. A second
+certificate, by periodicity, preserves the two strict inequalities.}
+
+\y{283}
+
+In the first row the lower limit on the right exceeds the upper one on the left. In
+the second, the upper one on the right lies below the lower one on the left.
+Therefore, inheriting $2$ increases the fraction recovered by the block of $3$ and reduces
+that of $5$. These are comparisons on different residuals. The comparison holds
+for the fractions recovered.
+
+\seccion{382.1}{14.01}{Why the weight of the copy is insufficient}
+
+\y{406.2}
+
+Let $B$ be the Gram matrix of the previous basis, $D$ the cross block with the copy and $B/p$ the
+Gram matrix of the copy. On removing from each column what the earlier basis already projects,
+there remains the Gram matrix $S_p=B/p-D^{\mathsf{T}}B^{-1}D$. With $v$ the inner products of the
+remaining columns with the residual,
+
+\ecu{482.1}{\eta_p=\frac{v^{\mathsf{T}}S_p^{-1}v}{Q}.}
+
+\y{509.7}
+
+Indeed, the normal equations give coefficients $S_p^{-1}v$ and the squared norm of what is recovered is $v^{\mathsf{T}}S_p^{-1}v$. Independence after projection is assumed.
+Multiplying the copy by $\sqrt{p}$ multiplies $S_p$ by $p$ and $v$ by $\sqrt{p}$. The fraction stays
+intact.
+
+\y{578.4}
+
+The relaxation at prime scales of Part IV and this chain share a factor $1/p$. The arithmetic recovery also depends on the directions. ER1
+proves that the sum of isolated logarithmic gains grows as a positive constant times $(\log x)^2$, while the joint one is at most $\log x+O(1)$.
+Determining whether this last one diverges is the step that completes that route.
+
+\y{660.5}
+
+In arithmetic, what a reference contributes depends on those that were already there.
+Part VII takes that question to two singularities that are compared.
+
+\nota{763.8}{9.61}{12.5}{\textbf{Sources} MG–04 ER1, §§8–13 and appendices A–B, annex E. The two certificates were reproduced.
+The precedent of the functional criterion is given in E2.}

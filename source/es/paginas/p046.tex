@@ -1,0 +1,56 @@
+\pagina{46}{VI}{El laboratorio aritmético}{{92}{503.3}}{8}
+
+\titulo{82.3}{Una herencia, dos efectos opuestos}
+
+\cuerpo{12.23}{15.9}\y{108}
+
+Para incorporar el primo $3$ después del $2$, se agregan $e_3$ y $e_6$ a $e_1, e_2$. Para el $5$,
+se agregan $e_5$ y $e_{10}$. En ambos casos se mide la reducción relativa del error de
+aproximación de $\chi$, respecto de lo que queda pendiente justo antes del paso.
+
+\tabla{163.1}{92}{10.2}{15.3}{2.4}{3.7}{@{}w{l}{67.7bp}@{\hspace{44.1bp}}w{c}{128bp}@{\hspace{44.1bp}}w{c}{127.4bp}@{}}{%
+\cb{Incorporación} & \cb{Desde $e_1$} & \cb{Tras incorporar el $2$} \\\midrule
+Primo $3$ & $[0{,}728466932;\ 0{,}728713016]$ & $[0{,}732666537;\ 0{,}734025638]$ \\
+Primo $5$ & $[0{,}677033193;\ 0{,}677264777]$ & $[0{,}642123214;\ 0{,}643557837]$ \\}
+
+\nota{248.5}{10.25}{13.5}{Intervalos racionales del primer certificado de ER1, redondeados hacia afuera. Un segundo
+certificado por periodicidad conserva las dos desigualdades estrictas.}
+
+\y{283}
+
+En la primera fila el límite inferior derecho supera al superior izquierdo. En
+la segunda, el superior derecho queda por debajo del inferior izquierdo. Por
+tanto, heredar el $2$ aumenta la fracción recuperada por el bloque del $3$ y reduce
+la del $5$. Son comparaciones sobre residuos distintos. La comparación vale
+para las fracciones recuperadas.
+
+\seccion{382.1}{14.01}{Por qué el peso de la copia es insuficiente}
+
+\y{406.2}
+
+Sea $B$ el Gram de la base anterior, $D$ el bloque cruzado con la copia y $B/p$ el
+Gram de la copia. Al quitar de cada columna lo que ya proyecta la base previa
+queda el Gram $S_p=B/p-D^{\mathsf{T}}B^{-1}D$. Con $v$ los productos interiores de las
+columnas restantes contra el residuo,
+
+\ecu{482.1}{\eta_p=\frac{v^{\mathsf{T}}S_p^{-1}v}{Q}.}
+
+\y{509.7}
+
+En efecto, las ecuaciones normales dan coeficientes $S_p^{-1}v$ y la norma cuadrada de lo recuperado es $v^{\mathsf{T}}S_p^{-1}v$. Se supone independencia tras la proyección.
+Multiplicar la copia por $\sqrt{p}$ multiplica $S_p$ por $p$ y $v$ por $\sqrt{p}$. La fracción queda
+intacta.
+
+\y{578.4}
+
+La relajación a escalas primas de la parte IV y esta cadena comparten un factor $1/p$. La recuperación aritmética depende además de las direcciones. ER1
+prueba que la suma de ganancias logarítmicas aisladas crece como una constante positiva por $(\log x)^2$, mientras la conjunta es a lo sumo $\log x+O(1)$.
+Determinar si esta última diverge es el paso que completa esa vía.
+
+\y{660.5}
+
+En la aritmética, lo que aporta una referencia depende de las que ya estaban.
+La parte VII lleva esa pregunta a dos singularidades que se comparan.
+
+\nota{763.8}{9.61}{12.5}{\textbf{Fuentes} MG–04 ER1, §§8–13 y apéndices A–B, anexo E. Los dos certificados se reprodujeron.
+El antecedente del criterio funcional se indica en E2.}

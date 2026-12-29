@@ -1,0 +1,65 @@
+\pagina{41}{V}{The organization of matter}{{92}{503.3}}{8}
+
+\titulo{82.3}{What it costs to recover a trace}
+
+\entrada[tinta]{109.9}{14.12}{17.8}{The remainder of a division by $73$ is kept. Is it possible to find out, from
+that datum alone, the remainder that division by $7$ would have left?}
+
+\cuerpo{12.23}{15.9}\y{150.9}
+
+The integers $1$ and $74$ agree modulo $73$. Modulo $7$ they give $1$ and $4$. Keeping
+the remainder modulo $511$ settles both questions. As in the box of p. \pr{16}, the
+finer reading allows the inherited one to be recovered.
+
+\y{203.7}
+
+\tono{verde}{\lb{Proposition. Cost of recovering a remainder.}} Let $N, D\ge1$ be integers. For $z\in\mathbb{Z}$,
+$z\text{ mod }N$ is known and $z\text{ mod }D$ is wanted. The number of possible answers
+$m$ and the minimum number $b$ of additional bits of fixed length are
+
+\ecu{262.3}{m=\frac{D}{\gcd(N, D)}, \qquad b=\lceil\log_2m\rceil.}
+
+\y{294.4}
+
+\es{Proof.} With the remainder $r$ known, the candidates are $r+kN$. Two indices
+$k, l$ produce the same remainder modulo $D$ when $D\mid(k-l)N$, that is, when
+$D/\gcd(N, D)$ divides $k-l$. Exactly $m$ classes remain. Theorem 3 on
+p. \pr{15} gives the cost.\fin
+
+\seccion{368.9}{14.01}{The same count at two levels}
+
+\tabla{375.8}{92}{10.2}{15.3}{2.4}{3.7}{@{}w{l}{129.5bp}@{\hspace{37.9bp}}w{r}{47.5bp}@{\hspace{37.9bp}}w{r}{51.6bp}@{\hspace{37.9bp}}w{r}{12.3bp}@{\hspace{37.9bp}}w{r}{18.9bp}@{}}{%
+\cb{Question} & \cb{Modulus $N$} & \cb{Target $D$} & \cb{$m$} & \cb{Bits} \\\midrule
+Recover what is inherited at $9$ & 511 & 7 & 1 & 0 \\
+Recover the remainder modulo $3$ & 511 & 3 & 3 & 2 \\
+Keep only the new factor & 73 & 7 & 7 & 3 \\
+Complete level $9$ & 7 & 511 & 73 & 7 \\
+Complete level $6$ & 21 & 63 & 3 & 2 \\}
+
+\nota{494.3}{10.25}{12.9}{The first modulus defines the datum available and the second, the question.}
+
+\y{515.3}
+
+The table on p. \pr{30} orders consecutive levels. Inheritance follows the divisors of the index. That is why $511$ allows the remainder modulo $7$ to be recovered and leaves
+open the three remainders modulo $3$. In general, since $M_{h+1}=2M_h+1$, two
+consecutive complements are coprime.
+
+\y{584}
+
+At $h=6$, knowing $r=z\text{ mod }21$ leaves three answers modulo $63$, namely
+$r, \ r+21, \ r+42$. Distinguishing them requires two bits of fixed length. To answer
+whether the first was realized, one bit is enough. The multiplicity of a factor and the number
+of bits answer different questions.
+
+\seccion{658.5}{14.01}{What must survive to the next step}
+
+\y{679.7}
+
+In the record modulo $511$, multiplying by $2$ preserves the seven distinctions
+modulo $7$, since $2$ has an inverse modulo $7$. Multiplying by $7$ takes those seven
+answers to zero. Both operations admit exact updating of the remainder.
+Only the first allows the earlier answer to be reconstructed from the
+new remainder.
+
+\nota{762}{9.38}{11.9}{\textbf{Sources} Theorems 2 and 3. \es{Laboratorio del cubo de espejos}, founding record of 23 October
+2026, §§2 and 4, R–01. The deduction for arbitrary moduli belongs to this edition.}

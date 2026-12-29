@@ -1,0 +1,48 @@
+\pagina{12}{II}{The logic of distinction}{{92}{503.3}}{8}
+
+\titulo{82.3}{An identity that can continue}
+
+\entrada[tinta]{109.9}{14.12}{17.8}{What must an organization preserve in order to occupy the place of
+a unit in the next relation?}
+
+\cuerpo{12.23}{15.9}\y{150.9}
+
+For each action $a$ a transformation $T_a\colon X\to X$ is fixed. All
+finite sequences of these actions are admitted. $T_w$ is written for their composition in
+order of execution, and $T_{\varnothing}=$ Id. Two states can be substituted for each other if
+
+\ecu{204.2}{x\sim y\quad\iff\quad q_c(T_wx)=q_c(T_wy)\quad\text{for all }c, w.}
+
+\caja{219}{82}{92}{503.3}{\tono{verde}{\lb{Theorem 2. Minimal sufficient reference.}} The class $[x]$ allows one to answer and
+to update. Any record $R$ that allows all those answers to be reconstructed
+uniquely determines the class of each state on $R(X)$.}
+
+\cuerpo{12.23}{15.9}\y{283.6}
+
+\es{Proof.} Equality of the answers is an equivalence. The empty sequence secures the present answers. Prepending $a$ to each continuation
+shows that $x\sim y$ implies $T_ax\sim T_ay$. The rule $[x]\mapsto[T_ax]$ is well defined.
+If $R(x)=R(y)$, identical answers are obtained for every continuation. Hence
+$R(x)\mapsto[x]$ is well defined and is fixed on the whole image.\fin
+
+\seccion{382.7}{14.01}{Closure, inheritance and relational readjustment}
+
+\y{406.8}
+
+There is \es{observable closure} when the record is enough to answer. There is \es{dynamic closure} if it can also be updated after each action. \es{Own closure} concerns
+the organization that sustains its identity. The theorem establishes the first two for the chosen operations. A \es{relational singularity} is an organization that sustains its identity by its own closure and can act as
+a reference in a later relation. Its internal states can change
+while those relations are preserved.
+
+\y{523.2}
+
+\es{Inheritance} consists in being able to recover what is relevant from the previous organization. \es{Relational readjustment} incorporates the new relations and verifies sufficiency. A composition $C(x, y)$ descends to the classes exactly when
+replacing either argument by an equivalent one leaves the class of the result intact. Necessity follows from applying a function to equal inputs.
+Sufficiency is proven by defining the result with any representatives.
+
+\y{639.7}
+
+For example, $x^2$ allows continuation under $x\mapsto-x$. If adding two states is admitted, the pairs $(1, 1)$ and $(-1, 1)$ have equal individual signatures, but the
+squares of the sums are $4$ and $0$. The new operation requires recovering a
+relation of signs.
+
+\nota{776.3}{9.61}{12.1}{\textbf{Sources} MF–55. MF–106, §§1–5. G–03, §2. MG–04 ER1, lemma 3A.}

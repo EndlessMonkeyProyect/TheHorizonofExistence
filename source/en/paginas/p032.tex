@@ -1,0 +1,77 @@
+\pagina{32}{V}{The organization of matter}{{92}{503.3}}{8}
+
+\titulo{78.8}{Nests and partners}
+
+\entrada[tinta]{106.7}{12.9}{15.5}{What distinguishes a number at which several relations arrive?}
+
+\cuerpo{11.7}{14.8}\y{131.5}
+
+A number is an identity that is reached through relations with others. A number
+where independent relations land is called a \es{nest}.
+
+\y{165.1}
+
+4 is the first nest. $2+2$ and $2\symup{×}2$ arrive at it. It is the only pair of positive
+integers whose sum and product agree, since $a+b=ab$ amounts to
+$(a-1)(b-1)=1$.
+
+\y{213.5}
+
+9 is another. $8+1$ arrives at it, from level 3, and $3\symup{×}3$, from the electron. 8 and
+9 are the only consecutive perfect powers (E15).
+
+\seccion{256.3}{13.6}{The image and the partner}
+
+\y{278.1}
+
+\tono{verde}{\lb{Definition.}} At each level, the total $T_h=2^h$ has two neighbors. The \es{image} is $M_h=
+T_h-1$, where the unit normalizes. The \es{partner} is $P_h=T_h+1$. A sphere holds the
+two halves, with the total at the equator.
+
+\tabla{317.9}{92}{9}{11.4}{2}{3.2}{@{}w{r}{10.8bp}@{\hspace{45.5bp}}w{r}{21.6bp}@{\hspace{45.5bp}}w{r}{32.4bp}@{\hspace{45.5bp}}w{l}{60bp}@{\hspace{45.5bp}}w{l}{104.5bp}@{}}{%
+\cb{$h$} & \cb{Total} & \cb{Image} & \cb{Partner} & \cb{New prime of the partner} \\\midrule
+2 & 4 & 3 & 5 & 5 \\
+3 & 8 & 7 & 9 = 3 · 3 & None \\
+4 & 16 & 15 & 17 & 17 \\
+5 & 32 & 31 & 33 = 3 · 11 & 11 \\
+6 & 64 & 63 & 65 = 5 · 13 & 13 \\
+7 & 128 & 127 & 129 = 3 · 43 & 43 \\
+9 & 512 & 511 & 513 = 3³ · 19 & 19 \\
+11 & 2048 & 2047 & 2049 = 3 · 683 & 683 \\}
+
+\cuerpo{11.23}{14.8}\y{449.6}
+
+\tono{verde}{\lb{Proposition. Novelty of the partner.}} For $h\ge2$, the partner contributes a prime that
+divides no image or partner of an earlier level, except at $h=3$.
+
+\cuerpo{11.7}{14.8}\y{483.2}
+
+\es{Proof.} One has $M_hP_h=M_{2h}$. By Zsigmondy (E6), if $2h\ne6$ there is a
+prime that divides $M_{2h}$ and for which the order of 2 is $2h$. That prime does not divide
+$M_h$, so it divides $P_h$. If $k<h$, it divides neither $M_k$ nor $P_k$, because both
+divide $M_{2k}$ and $2k<2h$. For $h=3$ the partner is $9=3\cdot3$, and 3 is the image of level 2.\fin
+
+\seccion{570.4}{13.6}{The scale that repeats}
+
+\y{592.2}
+
+When the total is squared, the new image joins the previous one and its partner.
+
+\ecu{613}{M_{2h}=M_hP_h, \qquad15=3\cdot5, \qquad255=3\cdot5\cdot17, \qquad65535=3\cdot5\cdot17\cdot257.}
+
+\y{633.4}
+
+From 4 to 16 and from 16 to 256, each step keeps the previous partners and adds one. 5
+is the partner of the electron and 17, that of the proton.
+
+\y{668.4}
+
+\lb{Two weaves against the light.} A weave of step 3 and another of step 5, held up to the light, let
+a form be seen that repeats every 15. Nobody draws it; it simply shows. Between one meeting
+and the next it reads the same in both directions.
+
+\figura{707.5}{92}{p032.pdf}
+
+\nota{755.2}{9.1}{11.4}{\textbf{Sources} \es{Exploración fundacional}, p. 28, principle of the new numbers. \es{Uni-hz}, version with cover
+dated 14 April 2025, p. 29, where $16^2=1^2+15\symup{×}17$ appears. E6. E15. The numbers 5, 17 and 257 are
+Fermat numbers.}

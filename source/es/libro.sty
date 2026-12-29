@@ -1,0 +1,84 @@
+% Estilo de «El umbral de la existencia». Medidas en puntos (bp) desde el borde superior de la hoja.
+\usepackage[paperwidth=595.28bp,paperheight=841.89bp,left=92bp,textwidth=411.28bp,top=20bp,textheight=805bp,headsep=0pt,headheight=0pt]{geometry}
+\usepackage[spanish,es-noshorthands,es-noquoting]{babel}
+\usepackage{array}\usepackage{amsmath}\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}\usepackage{unicode-math}\usepackage{xcolor,array,booktabs,graphicx,pdfpages}
+\usepackage[hidelinks,bookmarksnumbered=false]{hyperref}\usepackage{bookmark}
+\defaultfontfeatures{Ligatures=TeX}
+\setmainfont{P052}[Path=\detokenize{fuentes_letra/},Extension=.otf,UprightFont=*-Roman,BoldFont=*-Bold,ItalicFont=*-Italic,BoldItalicFont=*-BoldItalic]
+\setsansfont{IBMPlexSans}[Path=\detokenize{fuentes_letra/},Extension=.ttf,UprightFont=*-Regular,BoldFont=*-Bold,ItalicFont=*-Italic,BoldItalicFont=*-BoldItalic]
+\setmathfont{latinmodern-math.otf}[Path=\detokenize{fuentes_letra/}]
+\newfontfamily\letratitulo{CormorantGaramond-Bold}[Path=\detokenize{fuentes_letra/},Extension=.ttf,RawFeature={-calt;-liga;-clig;-dlig;-kern}]
+\definecolor{tinta}{HTML}{202828}\definecolor{verde}{HTML}{126263}\definecolor{titulo}{HTML}{143337}\definecolor{gris}{HTML}{46595A}\definecolor{ocre}{HTML}{906735}\definecolor{petroleo}{HTML}{16484B}\definecolor{linea}{HTML}{B9B7A8}
+\topskip=0pt\pagestyle{empty}\unaccentedoperators\parindent=0pt\parskip=0pt\color{tinta}
+\tolerance=1500\emergencystretch=6pt\hyphenpenalty=80\widowpenalty=0\clubpenalty=0\interlinepenalty=0
+\lineskiplimit=-9pt\lineskip=0pt\raggedbottom\maxdepth=\maxdimen
+\setlength\heavyrulewidth{.53bp}\setlength\lightrulewidth{.4bp}
+% ---- Posición. \fijo: cada bloque arranca en su altura original. \fluido: los bloques se siguen con separación natural.
+\newif\iffijo\fijotrue
+\newcommand\fijo{\fijotrue}\newcommand\fluido{\fijofalse}
+\newlength\sepbloque\sepbloque=5bp
+\newdimen\destino
+\newcommand\irA[1]{\par\vskip0pt\penalty10000\relax
+  \destino=\dimexpr#1-20bp-\pagetotal\relax
+  \iffijo\ifdim\destino>-5bp \vskip\destino\else\vskip\sepbloque\fi\else\vskip\sepbloque\fi
+  \penalty10000\relax\prevdepth=0pt}
+\newcommand\y[1]{\irA{\dimexpr#1bp-\baselineskip\relax}}
+\newbox\cajaA
+\newcommand\poner[2]{\irA{\dimexpr#1bp-\ht\cajaA\relax}\prevdepth=-1000pt\hbox{\kern#2\box\cajaA}}
+% ---- Página
+\newlength\mizq\newlength\mder
+\newcommand\margenes[2]{\mizq=\dimexpr#1bp-92bp\relax\mder=\dimexpr503.3bp-#2bp\relax\leftskip=\mizq\rightskip=\mder}
+\newcommand\simbolo{\includegraphics{figuras/simbolo.pdf}}
+\newcommand\absoluto[3]{\rlap{\kern\dimexpr#1bp-92bp\relax\raise-\dimexpr#2bp-20bp\relax\hbox{#3}}}
+\newcommand\pagina[5]{\clearpage\setcounter{page}{#1}\hypertarget{pag.#1}{}\hrule height0pt\relax
+  \leftskip=0pt\rightskip=0pt\setbox\cajaA=\hbox to0pt{%
+   \absoluto{90.6}{38.9}{\simbolo}%
+   \absoluto{113}{37.3}{\itshape\fontsize{10.5bp}{12bp}\selectfont\hyperlink{pag.3}{El umbral de la existencia}}%
+   \absoluto{503.3}{37.2}{\llap{{\color{ocre}\fontsize{10.4bp}{12bp}\selectfont #2}\hskip9bp{\sffamily\bfseries\color{verde}\fontsize{8.25bp}{10bp}\selectfont\addfontfeatures{LetterSpace=#5}\MakeUppercase{#3}}}}%
+   \absoluto{92}{48.7}{\color{linea}\vrule width411.28bp height.48bp}%
+   \absoluto{92}{790.2}{\color{linea}\vrule width411.28bp height.48bp}%
+   \absoluto{92}{808.5}{\sffamily\color{gris}{\bfseries\fontsize{8.35bp}{10bp}\selectfont Endless Monkey Project}\hskip8.5bp{\color{ocre}\raise.9bp\hbox{\fontsize{5bp}{5bp}\selectfont\textbullet}}\hskip8.2bp\fontsize{8.65bp}{10bp}\selectfont Relational Geometry Program}%
+   \absoluto{503.3}{809}{\llap{\fontsize{12.1bp}{12bp}\selectfont\hyperlink{pag.3}{#1}}}%
+   \hss}\ht\cajaA=0pt\dp\cajaA=0pt\nointerlineskip\box\cajaA\margenes#4}
+% ---- Bloques
+\newcommand\cuerpo[2]{\par\fontsize{#1bp}{#2bp}\selectfont\def\tam{#1}}
+\newcommand\titulo[3][26]{{\color{titulo}\letratitulo\fontsize{#1bp}{30bp}\selectfont\y{#2}\leftskip=\mizq\rightskip=-30bp plus1fil\relax #3\par}}
+\newcommand\subtitulo[3]{{\color{verde}\letratitulo\fontsize{#2bp}{20bp}\selectfont\y{#1}\rightskip=0pt plus1fil\relax #3\par}}
+\newcommand\en[2]{\absoluto{#1}{20}{#2}}
+\newcommand\renglon[2]{\setbox\cajaA=\hbox to0pt{#2\hss}\ht\cajaA=0pt\dp\cajaA=0pt\poner{#1}{0pt}}
+\newcommand\entrada[5][titulo]{{\color{#1}\itshape\cuerpo{#3}{#4}\y{#2}#5\par}}
+\newcommand\seccion[3]{{\color{verde}\bfseries\fontsize{#2bp}{16bp}\selectfont\y{#1}#3\par}}
+\newcommand\nota[4]{{\sffamily\color{gris}\cuerpo{#2}{#3}\y{#1}#4\par}}
+\newcommand\ecu[3][0]{\setbox\cajaA=\hbox to\dimexpr411.28bp-\mizq-\mder\relax{\hskip#1bp plus1fil minus1fil$\displaystyle #3$\hskip-#1bp plus1fil minus1fil}\poner{#2}{\mizq}}
+\newcommand\figura[3]{\setbox\cajaA=\vbox to0pt{\hbox{\includegraphics{figuras/#3}}\vss}\poner{#1}{\dimexpr#2bp-92bp\relax}}
+\newcommand\irregular{\rightskip=1\mder plus2em\relax}  % margen derecho sin justificar, vale para su párrafo
+\newcommand\filete[3]{\par\vskip0pt\penalty10000\relax\destino=\iffijo\dimexpr#1bp-20bp-\pagetotal\relax\else\sepbloque\fi
+  \setbox\cajaA=\hbox to0pt{\kern\dimexpr#2bp-92bp\relax\raise-\destino\hbox{\color{linea}\vrule width\dimexpr#3bp-#2bp\relax height.52bp}\hss}\ht\cajaA=0pt\dp\cajaA=0pt\nointerlineskip\box\cajaA\nointerlineskip}
+\newlength\sepcaja
+\newcommand\caja[6][4]{% [separación de párrafos]{altura del filo}{filo}{izquierda}{derecha}{texto}
+  \setbox\cajaA=\vtop{\kern0pt\hbox{{\color{verde}\vrule width1.02bp}\hskip\dimexpr#4bp-#3bp-1.02bp\relax\vbox{\hsize=\dimexpr#5bp-#4bp\relax\leftskip=0pt\rightskip=0pt\parskip=#1bp\linewidth=\hsize\textwidth=\hsize\abovedisplayskip=2bp\belowdisplayskip=2bp\abovedisplayshortskip=2bp\belowdisplayshortskip=2bp #6\par\kern3.4bp}}}\poner{#2}{\dimexpr#3bp-92bp\relax}}
+\newcommand\hueco[1]{\addlinespace[#1bp]}
+% \tabla{altura}{izquierda}{cuerpo}{interlínea}{sobre filete}{bajo filete}{columnas}{filas}
+\newcommand\tabla[8]{{\sffamily\fontsize{#3bp}{#4bp}\selectfont\aboverulesep=#5bp\belowrulesep=#6bp\tabcolsep=0pt%
+  \setbox\cajaA=\hbox{\raggedright\begin{tabular}[t]{#7}\toprule #8\bottomrule\end{tabular}}\ht\cajaA=0pt\poner{#1}{\dimexpr#2bp-92bp\relax}}}
+\renewcommand\arraystretch{1}
+% ---- En línea
+\newcommand\lb[1]{{\sffamily\bfseries\fontsize{\fpeval{\tam*0.96}bp}{\baselineskip}\selectfont #1}\hspace{0.2em}}
+\newcommand\pal[1]{{\sffamily\fontsize{\fpeval{\tam*0.96}bp}{\baselineskip}\selectfont #1}}
+\newcommand\es[1]{{\itshape #1}}
+\newcommand\cb[1]{{\bfseries #1}}
+\newcommand\tono[2]{{\color{#1}#2}}
+\newcommand\pr[1]{\hyperlink{pag.#1}{#1}}            % remisión a una página
+\newcommand\pag[2]{\hyperlink{pag.#1}{#2}}           % remisión con otro texto
+\newcommand\ur[2]{\href{#1}{\color{verde}#2}}        % enlace externo
+\newcommand\fin{\unskip\nobreak\hfill$\mdlgwhtsquare$}  % cierre de una demostración
+% ---- Portada, epígrafe y anexos
+\newfontfamily\letraligera{OpenSans-Light}[Path=\detokenize{fuentes_letra/},Extension=.ttf]
+\newfontfamily\letraportada{OpenSans-Regular}[Path=\detokenize{fuentes_letra/},Extension=.ttf]
+\newfontfamily\han{NotoSerifCJK-epigrafe}[Path=\detokenize{fuentes_letra/},Extension=.otf]
+\newcommand\centro[2]{\absoluto{297.64}{#1}{\hbox to0pt{\hss #2\hss}}}
+\newcommand\portada[1]{\clearpage\setcounter{page}{1}\hypertarget{pag.1}{}\hrule height0pt\relax\leftskip=0pt\rightskip=0pt
+  \setbox\cajaA=\hbox to0pt{\absoluto{0}{841.89}{\includegraphics{figuras/portada_fondo.pdf}}#1\hss}\ht\cajaA=0pt\dp\cajaA=0pt\nointerlineskip\box\cajaA}
+\newenvironment{centrado}{\par\leftskip=1\mizq plus1fil\relax\rightskip=1\mder plus1fil\relax}{\par}
+\newcounter{hojaanexo}
+\newcommand\anexos{\setcounter{hojaanexo}{67}\includepdf[pages=-,pagecommand={\stepcounter{hojaanexo}\hypertarget{pag.\thehojaanexo}{}}]{anexos/anexos.pdf}}

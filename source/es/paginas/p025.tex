@@ -1,0 +1,63 @@
+\pagina{25}{IV}{La geometría de la quinta referencia}{{92}{503.3}}{8}
+
+\titulo{82.3}{Lo que el centro permite distinguir}
+
+\cuerpo{12.23}{15.9}\y{108}
+
+Sea $f$ un campo escalar. Se registran $x_i=f(p_i)$ y luego $y=f(0)$. Las cuatro
+primeras lecturas determinan un único campo afín $b+g\cdot p$, pues la matriz
+de interpolación tiene cuatro filas independientes. Como los vértices suman
+cero, el valor central previsto es $\bar{x}=\frac{1}{4}\sum_ix_i$.
+
+\y{176.7}
+
+Si se admite un campo más general, basta tomar
+
+\ecu{199.6}{f_h(p)=f(p)+h\bigl(1-\| p\| ^2/d^2\bigr).}
+
+\y{221}
+
+Para cualquier $h$ permanecen idénticas las cuatro lecturas. En el centro, $f_h(0)-
+f(0)=h$. La quinta posición ya estaba determinada cuando la quinta lectura
+aún podía tomar cualquier valor.
+
+\y{273.9}
+
+\tono{verde}{\lb{Teorema 6. Componente que falta.}} Sea $X=(x_1, x_2, x_3, x_4, y)^{\mathsf{T}}$, $\delta=y-\bar{x}$ y
+$\ell=(-1/4, -1/4, -1/4, -1/4, 1)^{\mathsf{T}}$. El conjunto de lecturas afines es $\mathcal{A}=\ker\ell^{\mathsf{T}}$.
+Se cumple
+
+\ecu{324.9}{(I-\Pi_{\mathcal{A}})X=\tfrac{4}{5}\ell\delta, \qquad\operatorname{dist}(X, \mathcal{A})^2=\tfrac{4}{5}\delta^2.}
+
+\y{349.2}
+
+\es{Demostración.} Las lecturas afines pertenecen al núcleo y tienen dimensión
+cuatro. El complemento está generado por $\ell$, cuya norma cuadrada es $5/4$.
+La proyección sobre esa recta da las dos identidades.\fin
+
+\y{402.1}
+
+Si se mantienen fijos los cuatro datos y solo se corrige el centro, el error cuadrado es $\delta^2$. El factor $4/5$ corresponde a permitir la corrección ortogonal de
+los cinco datos con igual peso.
+
+\seccion{469.4}{14.01}{Qué clase de curvatura se registra}
+
+\y{493.5}
+
+Para $f(p)=b+g\cdot p+\frac{1}{2}p^{\mathsf{T}}Hp$, $H=H^{\mathsf{T}}$, la suma de los términos lineales se
+anula. Como $\sum p_ip_i^{\mathsf{T}}=4t^2I$, queda
+
+\ecu{537.9}{\delta=-\frac{t^2}{2}\text{ tr}H=-\frac{a^2}{16}\text{ tr}H.}
+
+\y{563.4}
+
+Un campo como $p_1^2-p_2^2$, donde los subíndices designan aquí coordenadas, se
+anula en los cinco puntos sin ser afín. La quinta lectura recupera una combinación de curvaturas. Las demás aún pueden distinguirse con otras referencias.
+
+\y{613.7}
+
+El centro aporta así un dato independiente de los otros cuatro. Queda por
+saber cuánto pesa cada comparación.
+
+\nota{763.8}{9.61}{12.5}{\textbf{Fuentes} MG integrado, §§6 y 10.1–10.2. MG–04 ER1, §§1–2. La parte VIII recupera la matriz
+completa.}

@@ -1,0 +1,57 @@
+\pagina{18}{III}{Dimension, scale and time}{{92}{503.3}}{8}
+
+\titulo{82.3}{Four signs and a cube}
+
+\entrada[tinta]{109.9}{14.12}{17.8}{If all the signs are inverted, each pair preserves its relation. How many
+differences remain when the common orientation is forgotten?}
+
+\cuerpo{12.23}{15.9}\y{150.9}
+
+\tono{verde}{\lb{Proposition A. Relative signs.}} Let $s_i\in\{-1, 1\}$ be the signs of $n$ nonzero real
+quantities of known magnitudes. In a graph with $c_0$ components, the
+squares of the sums on all the edges are to be recovered. If all the
+signs are possible, $n-c_0$ bits of fixed length are necessary and sufficient.
+
+\y{219.6}
+
+\es{Proof.} The identity on p. \pr{13} allows one to pass from each answer to the
+product $s_is_j$ and back. Two assignments give all the same products exactly when they differ by a common inversion per component.
+Each class contains $2^{c_0}$ of the $2^n$ assignments. There remain $2^{n-c_0}$ classes. It is enough
+to store one product per edge of a tree in each component. Along
+a path the interior signs appear twice and cancel.\fin
+
+\seccion{334.7}{14.01}{A realization for four references}
+
+\y{358.8}
+
+In the complete network the first reference is chosen and one writes
+
+\ecu{380.3}{u=(s_1s_2, \ s_1s_3, \ s_1s_4), \qquad u_1u_2u_3=s_1s_2s_3s_4.}
+
+\y{401.7}
+
+Each $u$ identifies a pair of opposite assignments, as on p. \pr{8}. The eight
+values of $u$ are the vertices of the cube of side two. The four with positive product form a regular tetrahedron and the other four, its central reflection.
+In each group, two distinct vertices differ in two coordinates and lie at
+distance $2\sqrt{2}$.
+
+\figura{474}{92}{p018.pdf}
+
+\cuerpo{10.25}{13.1}\y{598.7}
+
+\lb{Figure 2.} Inverting only $s_1$ changes $u$ into $-u$. Inverting all four signs leaves $u$ intact. The cover
+figure represents this distinction.
+
+\seccion{634.8}{13.6}{The superposed image}
+
+\cuerpo{12.2}{15.1}\y{654.9}
+
+Three mirrors pass through the center, one perpendicular to each axis. Any
+of them takes the tetrahedron to its reflection, and the three together take each vertex
+to the opposite one. With the same center, the two tetrahedra are superposed and bring together
+the eight vertices of the cube. The superposition keeps in uncertainty which
+of the two orientations is the reflection of the other. The swap preserves the
+set and, by pp. \pr{8} and \pr{15}, one bit identifies the original.
+
+\nota{752.5}{9.52}{12.3}{\textbf{Sources} Deduction of edition 1.1 from theorem 3 and the incidence matrix. The Euclidean
+metric is adopted in the space of signs. O19, §§3–5. CME–001, result 3.}

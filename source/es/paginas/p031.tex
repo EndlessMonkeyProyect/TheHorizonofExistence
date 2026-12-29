@@ -1,0 +1,72 @@
+\pagina{31}{V}{La organización de la materia}{{95.4}{499.9}}{8}
+
+\titulo{82.3}{Lo que se hereda en cada nivel}
+
+\cuerpo{12.03}{15.7}\y{108}
+
+$M_0=0$ y $M_1=1$ preceden a los primos. El electrón aporta el primer primo,
+$M_2=3$. El protón reúne ese tres y el cinco en $M_4=15$. ¿Cómo distinguir lo
+heredado de lo que aparece por primera vez?
+
+\cuerpo{12.03}{15.6}\y{160}
+
+\tono{verde}{\lb{Definición.}} Para $h\ge2$, la herencia es $H_h=\operatorname{mcm}_{d|h, 1\le d<h}M_d$, con $M_d=
+2^d-1$. Un primo de $M_h$ es \es{primitivo} si aparece por primera vez en $h$. Los demás
+son \es{heredados}. Hay \es{refuerzo} cuando el exponente de un primo heredado supera
+el que tiene en $H_h$.
+
+\cuerpo{11.55}{15}\y{227.6}
+
+\es{\tono{verde}{\lb{Proposición B. Clasificación aritmética.}} \textup{El} cierre compositivo \textup{reúne primos}}
+
+\cuerpo{12.03}{15.7}\y{243.2}
+
+heredados y primitivos. Ocurre exactamente cuando $h$ es compuesto y $h\ne6$.
+Los primeros casos son $4, 8, 9, 10, 12, 14, 15, 16$.
+
+\y{279.5}
+
+\es{Demostración.} Si $1<d<h$ divide a $h$, entonces $M_d\mid M_h$ por la factorización
+de $(2^d)^{h/d}-1$. A la inversa, si un primo divide a $M_k$ y a $M_h$ con $k<h$, el orden
+de $2$ módulo ese primo divide a ambos índices. Es mayor que uno y menor
+que $h$, luego $h$ es compuesto. Esto también prueba que cada primo heredado
+divide a $H_h$.
+
+\cuerpo{12.03}{15.6}\y{362.8}
+
+Por Zsigmondy (E6), $2^h-1$ tiene un primo primitivo salvo en $h=6$. La otra
+excepción en $h=2$ exigiría que $2+1$ fuese potencia de dos. En $63=3^2\cdot7$
+ambos primos son heredados.\fin
+
+\seccion{419.9}{13.78}{Cinco clases genealógicas}
+
+\tabla{429.2}{95.4}{9.3}{11.6}{2.6}{5.4}{@{}w{l}{109.2bp}@{\hspace{12.8bp}}P{150.7bp}@{\hspace{28.4bp}}w{l}{100.6bp}@{}}{%
+\cb{Clase} & \cb{Condición} & \cb{Índices} \\\midrule
+Raíz & Índice primo, $H_h$ = 1. & 2, 3, 5, 7, 11, 13, 17, 19 \\\hueco{2.3}
+Primer cierre generativo & Primer caso con herencia y novedad prima. & 4 \\\hueco{2.2}
+Extensión heredada & Herencia con primos nuevos y multiplicidades heredadas intactas. & 8, 9, 10, 12, 14, 15, 16 \\\hueco{2.3}
+Recombinación resonante & Refuerzo de un factor heredado como única novedad. & 6 \\\hueco{2.2}
+Extensión mixta & Primos nuevos y refuerzo. & 18, 20 \\}
+
+\nota{570.9}{9.15}{11.5}{Índices hasta $h$= 20.}
+
+\seccion{591.1}{13.78}{El caso que distingue las reglas}
+
+\y{611.7}
+
+En $h=11$, el único divisor propio positivo es $1$. Por eso $H_{11}=M_1=1$. Como
+el orden de $2$ módulo $23$ y módulo $89$ divide a $11$ y supera la unidad, vale $11$
+en ambos casos.
+
+\y{663.7}
+
+«La novedad debe evaluarse por sus factores primitivos, no por la primalidad del número completo». Así, $2047=23\cdot89$ es una raíz con dos primos
+primitivos. En cambio, $H_6=21$ y $M_6/H_6=3$ refuerza el tres.
+
+\cuerpo{12.03}{15.7}\y{715.6}
+
+El 16 reaparece en las dieciséis firmas de la p. \pr{19}. El paso siguiente es relacionar los estados y las operaciones de ambas construcciones.
+
+\nota{751.8}{9.45}{12.2}{\textbf{Fuentes} MG–01, teorema B. E6. \es{Economía hereditaria y novedad prima. Genealogía de cierres
+en la secuencia} $M_n=2^n-1$, v2.0.0, agosto de 2026, §§3–12. Aplicación al índice 11 en esta
+edición.}

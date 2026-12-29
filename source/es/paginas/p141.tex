@@ -1,0 +1,73 @@
+\pagina{141}{}{Nota final}{{92}{503.3}}{6}
+
+\titulo{78.9}{Dos puntos fuera del origen}
+
+\entrada[tinta]{106.7}{12.9}{15.6}{La pendiente en cero mide el segundo momento. Dos mediciones a resolución
+finita permiten pedirle más a la misma geometría.}
+
+\cuerpo{11.1}{13.8}\y{145.7}
+
+Se toma solo el ajuste eléctrico del protón de Borah y colaboradores. Se calcula la
+diferencia de la página anterior y se compara con las dos extracciones del neutrón
+publicadas por Warren y colaboradores.
+
+\tabla{181.5}{92}{9.6}{13}{2.1}{3}{@{}w{l}{47.4bp}@{\hspace{40.9bp}}w{r}{37.2bp}@{\hspace{40.9bp}}w{r}{37.2bp}@{\hspace{40.9bp}}w{r}{52.9bp}@{\hspace{40.9bp}}w{r}{73.1bp}@{}}{%
+\cb{Q² en GeV²} & \cb{P(sq/2)} & \cb{P(sq)} & \cb{N calculado} & \cb{N publicado} \\\midrule
+0,50 & 0,53586 & 0,33518 & 0,06689 & 0,0526 ± 0,0042 \\
+1,00 & 0,33518 & 0,16411 & 0,05702 & 0,0454 ± 0,0065 \\}
+
+\seccion{255.5}{13.6}{Cómo se obtuvo la comparación}
+
+\y{275.5}
+
+Se usa el polinomio de grado ocho en $z$ de la referencia. La carga inicial vale uno
+y las cuatro condiciones de suma equivalen a un cero de orden al menos cuatro en
+$z=1$. Esas cinco condiciones completan los cuatro coeficientes publicados. Las dos
+evaluaciones de $P$ comparten los mismos coeficientes.
+
+\ecu{341}{z(q)=\frac{\sqrt{t_c+q}-\sqrt{t_c-t_0}}{\sqrt{t_c+q}+\sqrt{t_c-t_0}}, \qquad t_c=4m_{\pi}^2, \qquad t_0=-0{,}21\text{ GeV}^2.}
+
+\y{365.2}
+
+El cálculo es afín en esos cuatro coeficientes. Al sumar los cambios absolutos que produce una incertidumbre de cada uno, se acota por arriba la incertidumbre propagada
+del protón, aun con correlaciones. Los topes son 0,00120 y 0,00237, redondeados hacia
+arriba.
+
+\y{423.4}
+
+Se combinan en cuadratura los dos errores experimentales del neutrón y la cota del
+protón, tomados como independientes entre sí. Con los valores sin redondear, las
+distancias son 3,27 y 1,67 unidades de esa escala. El error de truncamiento y los sesgos
+compartidos quedan aparte. Los dos puntos comparten coeficientes y se leen como
+un solo contraste.
+
+\seccion{504}{13.6}{Qué fija el origen $\mathbf{y}$ qué fija la curva}
+
+\y{524}
+
+Los valores del perfil común quedan por encima de los dos medidos, con la mayor
+distancia en el primero. La curva pide un perfil propio para cada nivel. Con perfiles
+$F_3$ y $F_4$ y pendientes $a_j=-6F_j'(0)$, los mismos pesos de carga dan
+
+\ecu{582.4}{\langle r^2\rangle_n=\frac{8}{3}(a_3-2a_4)\bar{\lambda}_n^2.}
+
+\y{604.6}
+
+Resulta $-8/3$ cuando $2a_4-a_3=1$. El radio del protón en la ruta A fija $a_4=1$, y entonces
+$a_3=1$. Las dos pendientes quedan determinadas, y los perfiles pueden separarse fuera
+del origen.
+
+\y{649.4}
+
+Hay además un control conjunto. Al sumar escalas sucesivas se cancelan los términos
+interiores. Para cualquier entero positivo $m$ resulta
+
+\ecu{688.4}{3\sum_{j=0}^{m-1}N(q/2^j)=P(sq/2^m)-P(sq).}
+
+\y{722.4}
+
+Con los dos puntos de la tabla se cancela el valor intermedio del protón. La suma calculada es 0,1239 y la medida, 0,0980.
+
+\nota{755.2}{9.1}{11.4}{\textbf{Fuentes} K. Borah y cols., \ur{https://arxiv.org/abs/2003.13640}{arXiv:2003.13640}, tabla 2 y ecs. (4), (6) y (13). Se usa $m_{\pi}=0{,}13957$ GeV. G.
+Warren y cols., \ur{https://arxiv.org/abs/nucl-ex/0308021}{arXiv:nucl-ex/0308021}, resultados a 0,5 y 1,0 GeV². E1 para las masas. Los cálculos y
+sus entradas se reproducen en verificar\_1\_25.py.}

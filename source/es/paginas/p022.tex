@@ -1,0 +1,74 @@
+\pagina{22}{III}{Dimensión, escala y tiempo}{{92}{503.3}}{8}
+
+\titulo{82.3}{Un ritmo que conserva la identidad}
+
+\cuerpo{12.23}{15.9}\y{108}
+
+\lb{Modelo reversible.} Para estados $x_j\in\mathbb{R}^m$, extremos fijos y $K=K^{\mathsf{T}}$ constante,
+se adopta la acción discreta
+
+\ecu{155.4}{S=\tfrac{1}{2}\sum_{j=0}^{N-1}(\|x_{j+1}-x_j\|^2-x_j^{\mathsf{T}}Kx_j).}
+
+\y{187.4}
+
+La derivada respecto de un estado interior es $2x_j-x_{j+1}-x_{j-1}-Kx_j$. Su
+anulación determina tanto el paso siguiente como el anterior,
+
+\ecu{224.8}{x_{j+1}=(2I-K)x_j-x_{j-1}.}
+
+\cuerpo{11.74}{15.9}\y{255.3}
+
+\tono{verde}{\lb{Proposición 4. Invariante.}} La cantidad $I_j=\frac{1}{2}\|x_{j+1}-x_j\|^2+\frac{1}{2}x_j^{\mathsf{T}}Kx_{j+1}$ permanece constante. En efecto,
+
+\ecu{292.6}{2(I_j-I_{j-1})=(x_{j+1}-x_{j-1})^{\mathsf{T}}(x_{j+1}-2x_j+x_{j-1}+Kx_j)=0.}
+
+\cuerpo{12.23}{15.9}\y{314.1}
+
+Con $u=(x_{j+1}+x_j)/2$ y $w=x_{j+1}-x_j$, se obtiene $2I_j=u^{\mathsf{T}}Ku+w^{\mathsf{T}}(I-
+K/4)w$. Para $0<K<4I$ la forma es positiva definida. Por eso las trayectorias
+permanecen acotadas.
+
+\y{366.9}
+
+En un modo con autovalor $k\in(0, 4)$, sustituir $e^{ij\theta}$ da $\cos\theta=1-k/2$. El
+retorno exacto del par de estados no nulo en $N$ pasos exige $N\theta\in2\pi\mathbb{Z}$. Con $k=
+1$ se vuelve en seis pasos. Una fase inconmensurable con la vuelta completa
+produce movimiento acotado sin retorno exacto.
+
+\seccion{450.1}{14.01}{Radio $\mathbf{y}$ causalidad}
+
+\y{474.2}
+
+En el modelo continuo $\ddot{x}=-\Gamma Gx$, con $\Gamma>0$ y $Gz=\lambda z$, $\lambda>0$, sustituir
+$z\cos(\omega t)$ da
+
+\ecu{511.6}{\omega^2=\Gamma\lambda, \qquad R_{\text{esp}}=\lambda^{-1/2}, \qquad R_{\text{esp}}\omega=\sqrt{\Gamma}.}
+
+\y{533.1}
+
+Si una red se actualiza solo con datos propios y de vecinos, en un paso la zona
+de influencia crece a lo sumo una arista. Por inducción, en $j$ pasos alcanza a lo
+sumo distancia $j$ de grafo. Para aristas de longitud $\ell$ y paso $T$, la cota es $\ell/T$.
+Medir ambas escalas permite comparar esa velocidad con la de la luz.
+
+\seccion{609.1}{12.6}{La orientación como sentido de giro}
+
+\cuerpo{11}{13.3}\y{626.2}
+
+Sea $J$ lineal en un espacio real de dimensión finita. Lleva cada modo $A$ a otro
+perpendicular y multiplica su norma por $R>0$, $\langle JA, A\rangle=0$ y $\| JA\| =R\| A\|$.
+
+\y{656.9}
+
+\lb{Proposición. Media vuelta.} $J^2=-R^2I$. Las condiciones dan $J^{\mathsf{T}}=-J$ y $J^{\mathsf{T}}J=R^2I$,
+así que $J^2=-J^{\mathsf{T}}J$.\fin
+
+\y{687.6}
+
+\lb{Definición del autor.} La orientación es el signo $\varepsilon=\pm1$ en $J_{\varepsilon}=\varepsilon J$. Los dos
+sentidos conservan la norma, el ritmo y el nivel. El positrón comparte el nivel 2 y el
+complemento 3 del electrón. El antiprotón comparte el nivel 4, el complemento 15 y el
+cierre del protón (p. \pr{39}). La p. \pr{36} relaciona esta orientación con la carga.
+
+\nota{764.8}{9.52}{12.3}{\textbf{Fuentes} MF–65 y MF–66 según MG–01, §10.1. G–03, §4. MG integrado, §4. \es{Matter, Antimatter
+and Dark Matter}, borrador de marzo de 2026, P1 y P2. Definición del 24 de diciembre.}

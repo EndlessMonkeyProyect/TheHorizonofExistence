@@ -1,0 +1,66 @@
+\pagina{29}{IV}{The geometry of the fifth reference}{{92}{503.3}}{8}
+
+\titulo{82.3}{What must survive the change of scale}
+
+\cuerpo{12.23}{17.9}\y{108}
+
+Suppose that before each relaxation step an orthogonal transport $U$ of $S_0$ is permitted. Only the total error $E=\| e\| ^2$ is queried, before and after
+each step. Let $E_j=\|P_je\|^2$, $h=2\gamma L\tau>0$, $r=e^{-h}$, $s=e^{-\Lambda h}$.
+
+\cuerpo{12.23}{15.9}\y{164.8}
+
+\tono{verde}{\lb{Theorem 9. Necessary memory.}} To know all future answers
+under the same actions, the following data are sufficient and necessary, in
+the sense that they determine exactly the equivalence classes.
+
+\tabla{216.6}{92}{10.2}{15.3}{2.4}{3.7}{@{}w{l}{50.6bp}@{\hspace{79.4bp}}w{l}{115.7bp}@{\hspace{79.4bp}}w{l}{86.1bp}@{}}{%
+\cb{Response} & \cb{Permitted transport} & \cb{Datum preserved} \\\midrule
+$\Lambda=1$ & Any orthogonal & $E$ \\
+$\Lambda\ne1$ & Preserves both sectors & $(E_D, E_I)$ \\
+$\Lambda\ne1$ & All orthogonal ones & $ee^{\mathsf{T}}$, or $e$ up to sign \\}
+
+\y{315.8}
+
+\es{Proof.} If $r=s$, $E^+=rE$. Without mixing, $E^+=rE_D+sE_I$ and $E_I=
+(E^+-rE)/(s-r)$. With free mixing and $n=\ell/\| \ell\|$,
+
+\ecu{355.8}{E^+=rE+(s-r)|\langle U^{\mathsf{T}}n, e\rangle|^2.}
+
+\y{377.3}
+
+The squared projections in every direction are read in this way. Polarization recovers $ee^{\mathsf{T}}$, since the readings on sums of vectors give the cross products. Linear operations and norms give equal answers for $e$ and
+$-e$. This is the equivalence of p. \pr{21}.\fin
+
+\seccion{460.5}{14.01}{A chain of relational readjustments}
+
+\y{484.6}
+
+With $G_k=G_0/\sigma_k^2$, $h_k=2\gamma L_0\tau_k/\sigma_k^2$ and $A_K=\sum_{k=1}^Kh_k$, each quotient of errors
+is an average of the two attenuations. Multiplying the bounds of each step
+gives, for $E_0>0$,
+
+\ecu{537.9}{e^{-\max(1,\Lambda)A_K}\le E_K/E_0\le e^{-\min(1,\Lambda)A_K}.}
+
+\y{559.4}
+
+For fixed $\Lambda>0$ the error vanishes in the limit exactly when $A_K$ diverges.
+With constant times and $\sigma_k=2^{k-1}$ the sum is finite. With $\sigma_k^2=p_k$, the successive
+primes, it diverges. The rule assumes that the target is preserved. Theorem 6
+of ER1 gives the complete condition when the target changes.
+
+\y{628.1}
+
+\lb{Dimension of the future readings.} For linear steps $A$ on a space
+of dimension $m$, start from the identity matrix and enlarge its linear space
+with the forms $A^{\mathsf{T}}HA$ of the previous stage. Each strict increase adds at
+least one dimension in the space of symmetric matrices. There are at most
+$m(m+1)/2-1$ increases. If the space stabilizes, every continuation is
+included by induction.
+
+\y{726.1}
+
+Up to here the scale has been free. Part V asks what scale each
+particle fixes.
+
+\nota{763.8}{9.61}{12.5}{\textbf{Sources} MG–04 ER1, theorems 3–6, pp. 4–8. The dossier includes their proofs and the
+trials with contributions.}

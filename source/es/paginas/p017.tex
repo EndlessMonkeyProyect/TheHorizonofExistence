@@ -1,0 +1,55 @@
+\pagina{17}{III}{Dimensión, escala y tiempo}{{92}{503.3}}{8}
+
+\titulo{82.3}{Cuando hace falta otra dimensión}
+
+\entrada[tinta]{109.9}{14.12}{17.8}{Una referencia puede seguir siendo válida para todas las preguntas anteriores y resultar insuficiente para una sola pregunta nueva.}
+
+\cuerpo{12.23}{15.9}\y{150.9}
+
+En el programa se habla de dimensión cuando una novedad necesita una relación independiente para conservarse. Hay una realización precisa de esta
+idea en el álgebra lineal. Sea $A$ una matriz de lecturas sobre $\mathbb{R}^n$ y $b$ una fila
+nueva. La respuesta $bx$ es recuperable desde $Ax$ exactamente cuando
+
+\ecu{220.1}{\ker A\subseteq\text{ ker}b\quad\iff\quad b\in\text{ fila}(A).}
+
+\y{246.7}
+
+\es{Demostración.} Si $Az=0$, los estados $0, z$ tienen la misma firma y deben dar el
+mismo valor de $b$. A la inversa, $Ax=Ay$ implica $x-y\in\text{ ker}A$, de modo que
+$bx=by$. El complemento ortogonal del núcleo es el espacio de filas. Fuera de
+ese espacio la fila agregada aumenta el rango en uno.\fin
+
+\seccion{329.9}{14.01}{Una red que conserva diferencias}
+
+\y{354}
+
+Supónganse $n$ nodos con valores reales y $c_0$ componentes conexas. Una matriz
+de incidencia $D$ registra $x_i-x_j$ en cada arista orientada. Si $Dx=0$, la igualdad
+se propaga a lo largo de cada camino. Hay una constante libre por componente
+y toda elección de esas constantes pertenece al núcleo. Por rango y nulidad,
+
+\ecu{423.2}{\operatorname{rango}D=n-c_0.}
+
+\y{444.6}
+
+Una arista dentro de una componente reproduce la suma orientada de diferencias ya disponibles. Una arista entre componentes recupera una diferencia
+hasta entonces libre. El argumento funciona también sobre el cuerpo de dos
+elementos, donde sumar y restar coinciden.
+
+\seccion{527.9}{14.01}{Del rango al espacio}
+
+\y{552}
+
+\irregular Un cuadrado trasladado sigue siendo plano. Considérense ahora el
+cuadrado y su copia juntos. Si la traslación tiene una componente
+perpendicular al plano original, un vértice de la copia aporta una tercera
+dirección independiente. La envolvente afín del conjunto pasa de dos
+dimensiones a tres. Si el desplazamiento es perpendicular y mide lo mismo
+que el lado, los ocho vértices forman un cubo.
+
+\y{647.6}
+
+En el tetraedro que sigue, los puntos permanecen en el mismo espacio. Lo
+que aumenta es el número de lecturas independientes.
+
+\nota{763.8}{9.61}{12.5}{\textbf{Fuentes} Ontología de la aparición relacional, §12. Nueva exploración fundacional, pp. 3–6. T.1–HC v2.3, §1.}

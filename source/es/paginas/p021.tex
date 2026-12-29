@@ -1,0 +1,60 @@
+\pagina{21}{III}{Dimensión, escala y tiempo}{{92}{503.3}}{8}
+
+\titulo{82.3}{Qué vuelve al dar media vuelta}
+
+\entrada[tinta]{109.9}{14.12}{17.8}{Una aguja gira sobre una hoja alrededor de su punto medio. Se traza la
+recta que une sus extremos. Media vuelta después, la aguja cubre otra vez
+la línea. Una marca en una punta revela qué cambió.}
+
+\figura{165}{92}{p021.pdf}
+
+\nota{279.7}{10.25}{12.9}{La línea punteada fija el eje inicial. El punto indica la misma punta durante todo el giro.}
+
+\seccion{306.5}{14.01}{Tres maneras de reconocer la aguja}
+
+\cuerpo{12.23}{15.9}\y{327.7}
+
+En el plano de la p. \pr{20} se toma $x\ne0$ y se escribe $x_{\theta}=e^{\theta J}x$ en una base
+ortonormal adaptada a $J$. Se llama \es{primer retorno} de una lectura al menor
+ángulo positivo que devuelve su valor inicial, cuando existe.
+
+\tabla{369.5}{92}{10.2}{15.3}{2.3}{3.7}{@{}w{l}{101.1bp}@{\hspace{92.4bp}}w{l}{40bp}@{\hspace{92.4bp}}w{l}{85.2bp}@{}}{%
+\cb{Qué se conserva} & \cb{Registro} & \cb{Cuándo coincide} \\\midrule
+Longitud & $\| x_{\theta}\|$ & En todo ángulo \\
+Eje y longitud & $x_{\theta}x_{\theta}^{\mathsf{T}}$ & En múltiplos de $\pi$ \\
+Eje, longitud y sentido & $x_{\theta}$ & En múltiplos de $2\pi$ \\}
+
+\cuerpo{11.74}{15.9}\y{459.5}
+
+\tono{verde}{\lb{Proposición. Retorno de una relación.}} El registro $Q(x)=xx^{\mathsf{T}}$ vuelve por
+primera vez en $\pi$. El vector vuelve por primera vez en $2\pi$.
+
+\cuerpo{12.23}{17.3}\y{496.4}
+
+\es{Demostración.} Si $Q(y)=Q(x)$, sus imágenes son la misma recta y sus trazas
+dan $\| y\| ^2=\| x\| ^2$. Por tanto, $y=x$ o $y=-x$. Ambos vectores dan la misma
+
+\cuerpo{12.23}{15.9}\y{529.6}
+
+matriz. En $x_{\theta}=x\cos\theta+Jx\sin\theta$, los vectores $x, Jx$ son independientes. El
+primer ángulo positivo con $x_{\theta}=\pm x$ es $\pi$. Para $x_{\theta}=x$ es $2\pi$. La longitud
+permanece constante y admite coincidencias arbitrariamente próximas al inicio.\fin
+
+\seccion{604.1}{14.01}{¿Cuándo importa distinguir las dos puntas?}
+
+\y{625.4}
+
+Para todo cambio lineal $A$, $Q(Ax)=AQ(x)A^{\mathsf{T}}$. La matriz permite seguir la
+evolución del eje. Si se fija una referencia $b$ y se pregunta por la distancia a
+ella, se obtiene
+
+\ecu{676.4}{\| x-b\| ^2-\| -x-b\| ^2=-4\langle b, x\rangle.}
+
+\y{695.6}
+
+Si $\langle b, x\rangle\ne0$, hace falta y basta un bit para elegir entre las dos respuestas. Si
+$b\ne0$ es perpendicular a $x$, ambas distancias coinciden ahora. Un cuarto de
+vuelta convierte $x$ en $Jx$, paralelo a $b$, y separa las respuestas. La comparación
+que se permitirá después determina qué conviene guardar hoy.
+
+\nota{763.8}{9.61}{12.5}{\textbf{Fuentes} \es{Orden cuatro y el lugar de} $\pi$, «Continuación». \es{Cierre, localidad y escala relacional mínima}, §§6–9 y 13. Teoremas 2, 3 y 9, pp. \pr{12}, \pr{15} y \pr{29}. Deducción de esta edición.}

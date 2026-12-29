@@ -1,0 +1,57 @@
+\pagina{18}{III}{Dimensión, escala y tiempo}{{92}{503.3}}{8}
+
+\titulo{82.3}{Cuatro signos y un cubo}
+
+\entrada[tinta]{109.9}{14.12}{17.8}{Si se invierten todos los signos, cada pareja conserva su relación. ¿Cuántas
+diferencias quedan cuando se olvida la orientación común?}
+
+\cuerpo{12.23}{15.9}\y{150.9}
+
+\tono{verde}{\lb{Proposición A. Signos relativos.}} Sean $s_i\in\{-1, 1\}$ los signos de $n$ cantidades
+reales no nulas de magnitudes conocidas. En un grafo de $c_0$ componentes se
+quieren recuperar los cuadrados de las sumas en todas las aristas. Si todos los
+signos son posibles, hacen falta y bastan $n-c_0$ bits de longitud fija.
+
+\y{219.6}
+
+\es{Demostración.} La identidad de la p. \pr{13} permite pasar de cada respuesta al
+producto $s_is_j$ y viceversa. Dos asignaciones dan todos los mismos productos exactamente cuando difieren en una inversión común por componente.
+Cada clase contiene $2^{c_0}$ de las $2^n$ asignaciones. Quedan $2^{n-c_0}$ clases. Basta
+guardar un producto por arista de un árbol en cada componente. A lo largo
+de un camino los signos interiores aparecen dos veces y se cancelan.\fin
+
+\seccion{334.7}{14.01}{Una realización para cuatro referencias}
+
+\y{358.8}
+
+En la red completa se elige la primera referencia y se escribe
+
+\ecu{380.3}{u=(s_1s_2, \ s_1s_3, \ s_1s_4), \qquad u_1u_2u_3=s_1s_2s_3s_4.}
+
+\y{401.7}
+
+Cada $u$ identifica un par de asignaciones opuestas, como en la p. \pr{8}. Los ocho
+valores de $u$ son los vértices del cubo de lado dos. Los cuatro con producto positivo forman un tetraedro regular y los otros cuatro, su reflejo central.
+En cada grupo, dos vértices distintos difieren en dos coordenadas y están a
+distancia $2\sqrt{2}$.
+
+\figura{474}{92}{p018.pdf}
+
+\cuerpo{10.25}{13.1}\y{598.7}
+
+\lb{Figura 2.} Invertir solo $s_1$ cambia $u$ por $-u$. Invertir los cuatro signos deja $u$ intacto. La figura
+de portada representa esta distinción.
+
+\seccion{634.8}{13.6}{La imagen sobrepuesta}
+
+\cuerpo{12.2}{15.1}\y{654.9}
+
+Tres espejos pasan por el centro, uno perpendicular a cada eje. Cualquiera
+de ellos lleva el tetraedro a su reflejo, y los tres juntos llevan cada vértice
+al opuesto. Con el mismo centro, los dos tetraedros se sobreponen y reúnen
+los ocho vértices del cubo. La superposición mantiene en incertidumbre cuál
+de las dos orientaciones es el reflejo de la otra. El intercambio conserva el
+conjunto y, por las pp. \pr{8} y \pr{15}, un bit identifica al original.
+
+\nota{752.5}{9.52}{12.3}{\textbf{Fuentes} Deducción de la edición 1.1 a partir del teorema 3 y de la matriz de incidencia. Se adopta
+la métrica euclidiana en el espacio de signos. O19, §§3–5. CME–001, resultado 3.}

@@ -1,0 +1,66 @@
+\pagina{29}{IV}{La geometría de la quinta referencia}{{92}{503.3}}{8}
+
+\titulo{82.3}{Qué debe sobrevivir al cambio de escala}
+
+\cuerpo{12.23}{17.9}\y{108}
+
+Supóngase que antes de cada paso de relajación se permite un transporte ortogonal $U$ de $S_0$. Se consulta únicamente el error total $E=\| e\| ^2$ antes y después
+de cada paso. Sean $E_j=\|P_je\|^2$, $h=2\gamma L\tau>0$, $r=e^{-h}$, $s=e^{-\Lambda h}$.
+
+\cuerpo{12.23}{15.9}\y{164.8}
+
+\tono{verde}{\lb{Teorema 9. Memoria necesaria.}} Para conocer todas las respuestas futuras
+bajo las mismas acciones, son suficientes y necesarios los datos siguientes, en
+el sentido de que determinan exactamente las clases de equivalencia.
+
+\tabla{216.6}{92}{10.2}{15.3}{2.4}{3.7}{@{}w{l}{50.6bp}@{\hspace{79.4bp}}w{l}{115.7bp}@{\hspace{79.4bp}}w{l}{86.1bp}@{}}{%
+\cb{Respuesta} & \cb{Transporte permitido} & \cb{Dato conservado} \\\midrule
+$\Lambda=1$ & Cualquier ortogonal & $E$ \\
+$\Lambda\ne1$ & Preserva ambos sectores & $(E_D, E_I)$ \\
+$\Lambda\ne1$ & Todos los ortogonales & $ee^{\mathsf{T}}$, o $e$ salvo signo \\}
+
+\y{315.8}
+
+\es{Demostración.} Si $r=s$, $E^+=rE$. Sin mezcla, $E^+=rE_D+sE_I$ y $E_I=
+(E^+-rE)/(s-r)$. Con mezcla libre y $n=\ell/\| \ell\|$,
+
+\ecu{355.8}{E^+=rE+(s-r)|\langle U^{\mathsf{T}}n, e\rangle|^2.}
+
+\y{377.3}
+
+Se leen así las proyecciones cuadradas en toda dirección. La polarización recupera $ee^{\mathsf{T}}$, pues las lecturas sobre sumas de vectores dan los productos cruzados. Las operaciones lineales y las normas dan respuestas iguales para $e$ y
+$-e$. Es la equivalencia de la p. \pr{21}.\fin
+
+\seccion{460.5}{14.01}{Una cadena de reajustes relacionales}
+
+\y{484.6}
+
+Con $G_k=G_0/\sigma_k^2$, $h_k=2\gamma L_0\tau_k/\sigma_k^2$ y $A_K=\sum_{k=1}^Kh_k$, cada cociente de errores
+es un promedio de las dos atenuaciones. Multiplicar las cotas de cada paso
+da, para $E_0>0$,
+
+\ecu{537.9}{e^{-\max(1,\Lambda)A_K}\le E_K/E_0\le e^{-\min(1,\Lambda)A_K}.}
+
+\y{559.4}
+
+Para $\Lambda>0$ fijo el error se anula en el límite exactamente cuando $A_K$ diverge.
+Con tiempos constantes y $\sigma_k=2^{k-1}$ la suma es finita. Con $\sigma_k^2=p_k$, los primos
+sucesivos, diverge. La regla supone que se conserva el objetivo. El teorema 6
+de ER1 da la condición completa cuando el objetivo cambia.
+
+\y{628.1}
+
+\lb{Dimensión de las lecturas futuras.} Para pasos lineales $A$ sobre un espacio
+de dimensión $m$, se parte de la matriz identidad y se amplía su espacio lineal
+con las formas $A^{\mathsf{T}}HA$ de la etapa previa. Cada aumento estricto agrega al
+menos una dimensión en el espacio de matrices simétricas. Hay a lo sumo
+$m(m+1)/2-1$ aumentos. Si el espacio se estabiliza, toda continuación queda
+incluida por inducción.
+
+\y{726.1}
+
+Hasta aquí la escala ha sido libre. La parte V pregunta qué escala fija cada
+partícula.
+
+\nota{763.8}{9.61}{12.5}{\textbf{Fuentes} MG–04 ER1, teoremas 3–6, pp. 4–8. Se incluyen en el expediente sus pruebas y los
+ensayos con aportes.}

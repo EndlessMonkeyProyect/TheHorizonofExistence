@@ -1,0 +1,55 @@
+\pagina{27}{IV}{La geometría de la quinta referencia}{{92}{503.3}}{8}
+
+\titulo{82.3}{El costo de una precisión}
+
+\cuerpo{12.23}{18.1}\y{108}
+
+Bajo un presupuesto geométrico $B=6a^2\alpha+4d^2\beta=\frac{3}{2}a^2L$, todo campo afín
+de gradiente $g$ produce $E=B\| g\| ^2/3$. Se deduce de $\sum p_ip_i^{\mathsf{T}}=(a^2/2)I$. El
+
+\cuerpo{12.23}{15.9}\y{142}
+
+mismo presupuesto admite ritmos diferentes en el sector central.
+
+\y{163}
+
+\tono{verde}{\lb{Proposición 8. Economía de recuperación.}} Se desea recuperar $X\in S_0$ de
+$CX+e$ por mínimos cuadrados. Se fija $L$ y se limita la amplificación central
+de errores a $1/\sqrt{\kappa L}$, con $0<\kappa<5$. El costo de lectura elegido es $\mathcal{T}=\| C\| _F^2=
+\operatorname{tr}G$. Los pesos de costo mínimo son únicos,
+
+\ecu{239.6}{\lambda_I=\kappa L, \qquad\beta=\frac{\kappa L}{5}, \qquad\alpha=\frac{(5-\kappa)L}{20}.}
+
+\y{271.4}
+
+\es{Demostración.} En los dos sectores los valores singulares de $C$ son $\sqrt{L}$ y $\sqrt{\lambda_I}$.
+El inverso sobre su imagen multiplica los errores correspondientes por sus
+recíprocos. Así $\lambda_I\ge\kappa L$. El costo $3L+\lambda_I$ es creciente y su extremo inferior es
+admisible. Sustituir en $L=4\alpha+\beta$ fija los pesos.\fin
+
+\tabla{342.4}{92}{10.2}{15.3}{2.4}{3.7}{@{}w{l}{126.9bp}@{\hspace{53bp}}w{r}{17.3bp}@{\hspace{53bp}}w{r}{16.9bp}@{\hspace{53bp}}w{r}{7.4bp}@{\hspace{53bp}}w{r}{30.9bp}@{}}{%
+\cb{Con $B=10$} & \cb{$a^2\alpha$} & \cb{$a^2\beta$} & \cb{$\Lambda$} & \cb{$\omega_I/\omega_D$} \\\midrule
+Igual peso & $4/3$ & $4/3$ & 1 & 1 \\
+Igual costo $w_{ij}d_{ij}^2$ por arista & 1 & $8/3$ & 2 & $\sqrt{2}$ \\
+Precisión relativa $\kappa=3$ & $2/3$ & 4 & 3 & $\sqrt{3}$ \\}
+
+\nota{443.5}{10.25}{13.4}{El cociente de ritmos supone una dinámica oscilatoria con el mismo coeficiente en ambos
+sectores. La intensidad cuadrática de lectura y el número de operaciones miden costos
+distintos.}
+
+\seccion{506}{14.01}{El límite de la identificación radial}
+
+\y{530.1}
+
+Con radios espectrales $\lambda^{-1/2}$, $R_I/R_D=1/\sqrt{\Lambda}>1/\sqrt{5}$. La tangencia daba
+$r_5/r\simeq0{,}224745$, menor que $1/\sqrt{5}\simeq0{,}447214$. Cada cociente exige su propio
+factor. Un mismo factor llevaría los dos radios espectrales a los dos radios de
+tangencia solo si $1/\sqrt{\Lambda}=r_5/r$, y eso queda fuera de la familia positiva.
+
+\y{599.3}
+
+La proporción $\Lambda$ se ha obtenido de los pesos. ¿Cómo se reconocería en un
+sistema cuyos pesos se ignoran?
+
+\nota{763.8}{9.61}{12.5}{\textbf{Fuentes} MG integrado, §§7–10.5. Se reserva $\kappa$ para la precisión solicitada y $\eta$ para la fracción
+de recuperación.}

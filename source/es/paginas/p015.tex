@@ -1,0 +1,60 @@
+\pagina{15}{II}{Lógica de la distinción}{{92}{503.3}}{8}
+
+\titulo{82.3}{Cuánto cuesta conservar la procedencia}
+
+\cuerpo{12.23}{15.9}\y{108}
+
+\lb{Desarrollo de la edición 1.0.} Supóngase conocida la firma $\Phi(x)$ y deseada
+una segunda respuesta $g(x)$. Para cada dato $y$ de la firma, se llama \es{fibra} al
+conjunto de estados que lo producen. Sea
+
+\ecu{161.3}{m=\sup_{y\in\Phi(X)}|g(\Phi^{-1}(y))|.}
+
+\y{198.1}
+
+\tono{verde}{\lb{Teorema 3. Suplemento mínimo.}} Si $1\le m<\infty$, hacen falta y bastan
+$\lceil\log_2m\rceil$ bits adicionales de longitud fija para recuperar $g$ exactamente. Si las
+cantidades crecen sin límite, hace falta un registro sin cota fija.
+
+\y{250.9}
+
+\es{Demostración.} Dentro de una misma fibra, respuestas diferentes deben recibir
+códigos diferentes. Un código de $b$ bits dispone de $2^b$ palabras. Para la suficiencia se fija, en cada fibra, una enumeración de sus distintas respuestas y se
+transmite el índice. El decodificador conoce la firma y las enumeraciones. Este argumento mide capacidad de registro, dejando aparte el costo de obtener
+los índices.\fin
+
+\seccion{366}{14.01}{Cualquier cambio de longitud entre dos paredes}
+
+\y{390.1}
+
+Tómense $\Phi=\phi_L$ y $g=\phi_M$, con $L, M>0$. La fibra de $x$ contiene $\pm x+2kL$.
+Por la paridad del plegado basta considerar $\phi_M(x+2kL)$.
+
+\y{427}
+
+Si $L/M=a/b$ en términos coprimos, hay a lo sumo $b$ valores, pues el índice
+puede reducirse módulo $b$. Para $0\le j<k<b$ dos de ellos coincidirían
+únicamente si
+
+\ecu{480.2}{(k-j)L\in M\mathbb{Z}\quad\mathrm{o}\quad x+(j+k)L\in M\mathbb{Z}.}
+
+\y{501.7}
+
+La primera opción contradice la coprimalidad. La segunda se evita eligiendo
+$x$ fuera de $M\mathbb{Z}+L\mathbb{Z}$, conjunto numerable. Así se alcanzan $b$ valores. Para una
+razón irracional, el mismo argumento con índices enteros arbitrarios produce
+infinitos valores.
+
+\y{570.4}
+
+\lb{Consecuencia.} La firma antigua basta exactamente cuando $L/M$ es entero
+positivo. Duplicar el recinto requiere un bit adicional en el peor caso. Una
+razón irracional admite aproximaciones de precisión finita, aunque la recuperación exacta exija un registro sin cota fija.
+
+\y{636.6}
+
+El caso de la duplicación se puede dibujar entero. Basta seguir una misma
+posición por tres recintos.
+
+\nota{763.8}{9.61}{12.5}{\textbf{Fuentes} Deducción a partir del plegado del cubo, MF–55 y el lema 3A de MG–04 ER1. Resultado
+de la edición 1.0 para longitudes arbitrarias.}

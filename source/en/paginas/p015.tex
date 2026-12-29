@@ -1,0 +1,60 @@
+\pagina{15}{II}{The logic of distinction}{{92}{503.3}}{8}
+
+\titulo{82.3}{What it costs to preserve provenance}
+
+\cuerpo{12.23}{15.9}\y{108}
+
+\lb{Development of edition 1.0.} Suppose that the signature $\Phi(x)$ is known and
+a second answer $g(x)$ is wanted. For each datum $y$ of the signature, the \es{fiber} is the
+set of states that produce it. Let
+
+\ecu{161.3}{m=\sup_{y\in\Phi(X)}|g(\Phi^{-1}(y))|.}
+
+\y{198.1}
+
+\tono{verde}{\lb{Theorem 3. Minimal supplement.}} If $1\le m<\infty$,
+$\lceil\log_2m\rceil$ additional bits of fixed length are necessary and sufficient to recover $g$ exactly. If the
+numbers grow without limit, a record without fixed bound is needed.
+
+\y{250.9}
+
+\es{Proof.} Within one and the same fiber, different answers must receive
+different codes. A code of $b$ bits has $2^b$ words available. For sufficiency, an enumeration of the distinct answers is fixed in each fiber and
+the index is transmitted. The decoder knows the signature and the enumerations. This argument measures recording capacity, leaving aside the cost of obtaining
+the indices.\fin
+
+\seccion{366}{14.01}{Any change of length between two walls}
+
+\y{390.1}
+
+Take $\Phi=\phi_L$ and $g=\phi_M$, with $L, M>0$. The fiber of $x$ contains $\pm x+2kL$.
+By the parity of the fold it is enough to consider $\phi_M(x+2kL)$.
+
+\y{427}
+
+If $L/M=a/b$ in lowest terms, there are at most $b$ values, since the index
+can be reduced modulo $b$. For $0\le j<k<b$ two of them would agree
+only if
+
+\ecu{480.2}{(k-j)L\in M\mathbb{Z}\quad\text{or}\quad x+(j+k)L\in M\mathbb{Z}.}
+
+\y{501.7}
+
+The first option contradicts coprimality. The second is avoided by choosing
+$x$ outside $M\mathbb{Z}+L\mathbb{Z}$, a countable set. Thus $b$ values are reached. For an
+irrational ratio, the same argument with arbitrary integer indices produces
+infinitely many values.
+
+\y{570.4}
+
+\lb{Consequence.} The old signature is enough exactly when $L/M$ is a positive
+integer. Doubling the enclosure requires one additional bit in the worst case. An
+irrational ratio admits approximations of finite precision, although exact recovery requires a record without fixed bound.
+
+\y{636.6}
+
+The case of doubling can be drawn in full. It is enough to follow one and the same
+position through three enclosures.
+
+\nota{763.8}{9.61}{12.5}{\textbf{Sources} Deduction from the folding of the cube, MF–55 and lemma 3A of MG–04 ER1. Result
+of edition 1.0 for arbitrary lengths.}

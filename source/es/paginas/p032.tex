@@ -1,0 +1,78 @@
+\pagina{32}{V}{La organización de la materia}{{92}{503.3}}{8}
+
+\titulo{78.8}{Nidos y parejas}
+
+\entrada[tinta]{106.7}{12.9}{15.5}{¿Qué distingue a un número al que llegan varias relaciones?}
+
+\cuerpo{11.7}{14.8}\y{131.5}
+
+Un número es una identidad que se alcanza por relaciones con otros. Se llama
+\es{nido} al número donde aterrizan relaciones independientes.
+
+\y{165.1}
+
+El 4 es el primer nido. Llegan a él $2+2$ y $2\symup{×}2$. Es la única pareja de enteros
+positivos cuya suma y cuyo producto coinciden, pues $a+b=ab$ equivale a
+$(a-1)(b-1)=1$.
+
+\y{213.5}
+
+El 9 es otro. Llegan a él $8+1$, desde el nivel 3, y $3\symup{×}3$, desde el electrón. El 8 y el
+9 son las únicas potencias perfectas consecutivas (E15).
+
+\seccion{256.3}{13.6}{La imagen $\mathbf{y}$ la pareja}
+
+\y{278.1}
+
+\tono{verde}{\lb{Definición.}} En cada nivel, el total $T_h=2^h$ tiene dos vecinos. La \es{imagen} es $M_h=
+T_h-1$, donde la unidad normaliza. La \es{pareja} es $P_h=T_h+1$. Una esfera reúne las
+dos mitades, con el total en el ecuador.
+
+\tabla{317.9}{92}{9}{11.4}{2}{3.2}{@{}w{r}{10.8bp}@{\hspace{45.5bp}}w{r}{21.6bp}@{\hspace{45.5bp}}w{r}{32.4bp}@{\hspace{45.5bp}}w{l}{60bp}@{\hspace{45.5bp}}w{l}{104.5bp}@{}}{%
+\cb{$h$} & \cb{Total} & \cb{Imagen} & \cb{Pareja} & \cb{Primo nuevo de la pareja} \\\midrule
+2 & 4 & 3 & 5 & 5 \\
+3 & 8 & 7 & 9 = 3 · 3 & Ninguno \\
+4 & 16 & 15 & 17 & 17 \\
+5 & 32 & 31 & 33 = 3 · 11 & 11 \\
+6 & 64 & 63 & 65 = 5 · 13 & 13 \\
+7 & 128 & 127 & 129 = 3 · 43 & 43 \\
+9 & 512 & 511 & 513 = 3³ · 19 & 19 \\
+11 & 2048 & 2047 & 2049 = 3 · 683 & 683 \\}
+
+\cuerpo{11.23}{14.8}\y{449.6}
+
+\tono{verde}{\lb{Proposición. Novedad de la pareja.}} Para $h\ge2$, la pareja aporta un primo que
+no divide a ninguna imagen ni pareja de un nivel anterior, salvo en $h=3$.
+
+\cuerpo{11.7}{14.8}\y{483.2}
+
+\es{Demostración.} Se cumple $M_hP_h=M_{2h}$. Por Zsigmondy (E6), si $2h\ne6$ hay un
+primo que divide a $M_{2h}$ y para el cual el orden de 2 es $2h$. Ese primo no divide
+a $M_h$, luego divide a $P_h$. Si $k<h$, tampoco divide a $M_k$ ni a $P_k$, porque ambos
+dividen a $M_{2k}$ y $2k<2h$. Para $h=3$ la pareja es $9=3\cdot3$, y el 3 ya es la imagen
+del nivel 2.\fin
+
+\seccion{570.4}{13.6}{La escala que se repite}
+
+\y{592.2}
+
+Al elevar el total al cuadrado, la nueva imagen reúne la anterior y su pareja.
+
+\ecu{613}{M_{2h}=M_hP_h, \qquad15=3\cdot5, \qquad255=3\cdot5\cdot17, \qquad65535=3\cdot5\cdot17\cdot257.}
+
+\y{633.4}
+
+De 4 a 16 y de 16 a 256, cada paso guarda las parejas anteriores y añade una. El 5
+es la pareja del electrón y el 17, la del protón.
+
+\y{668.4}
+
+\lb{Dos tramas a la luz.} Una trama de paso 3 y otra de paso 5, puestas a la luz, dejan
+ver una forma que se repite cada 15. Nadie la dibuja, solo se nota. Entre un encuentro
+y el siguiente se lee igual en los dos sentidos.
+
+\figura{707.5}{92}{p032.pdf}
+
+\nota{755.2}{9.1}{11.4}{\textbf{Fuentes} \es{Exploración fundacional}, p. 28, principio de los números nuevos. \es{Uni-hz}, versión con portada
+del 14 de abril de 2025, p. 29, donde figura $16^2=1^2+15\symup{×}17$. E6. E15. Los números 5, 17 y 257 son
+números de Fermat.}

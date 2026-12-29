@@ -1,0 +1,48 @@
+\pagina{12}{II}{Lógica de la distinción}{{92}{503.3}}{8}
+
+\titulo{82.3}{Una identidad que puede continuar}
+
+\entrada[tinta]{109.9}{14.12}{17.8}{¿Qué tiene que conservar una organización para poder ocupar el lugar de
+una unidad en la relación siguiente?}
+
+\cuerpo{12.23}{15.9}\y{150.9}
+
+Para cada acción $a$ se fija una transformación $T_a\colon X\to X$. Se admiten todas
+las secuencias finitas de esas acciones. Se escribe $T_w$ para su composición en
+el orden de ejecución y $T_{\varnothing}=$ Id. Dos estados pueden sustituirse si
+
+\ecu{204.2}{x\sim y\quad\iff\quad q_c(T_wx)=q_c(T_wy)\quad\text{para todo }c, w.}
+
+\caja{219}{82}{92}{503.3}{\tono{verde}{\lb{Teorema 2. Referencia suficiente mínima.}} La clase $[x]$ permite responder y
+actualizar. Cualquier registro $R$ que permita reconstruir todas esas respuestas
+determina de manera única la clase de cada estado sobre $R(X)$.}
+
+\cuerpo{12.23}{15.9}\y{283.6}
+
+\es{Demostración.} La igualdad de las respuestas es una equivalencia. La secuencia vacía asegura las respuestas presentes. Anteponer $a$ a cada continuación
+muestra que $x\sim y$ implica $T_ax\sim T_ay$. La regla $[x]\mapsto[T_ax]$ está bien definida.
+Si $R(x)=R(y)$, se obtienen respuestas idénticas para toda continuación. Por
+ello $R(x)\mapsto[x]$ está bien definida y queda fijada en toda la imagen.\fin
+
+\seccion{382.7}{14.01}{Cierre, herencia $\mathbf{y}$ reajuste relacional}
+
+\y{406.8}
+
+Hay \es{cierre observable} cuando el registro basta para responder. Hay \es{cierre dinámico} si además se puede actualizar tras cada acción. El \es{cierre propio} concierne
+a la organización que sostiene su identidad. El teorema establece los dos primeros para las operaciones elegidas. Una \es{singularidad relacional} es una organización que sostiene su identidad por cierre propio y puede actuar como
+referencia en una relación posterior. Sus estados internos pueden cambiar
+mientras esas relaciones se conservan.
+
+\y{523.2}
+
+La \es{herencia} consiste en poder recuperar lo pertinente de la organización anterior. El \es{reajuste relacional} incorpora las nuevas relaciones y verifica la suficiencia. Una composición $C(x, y)$ desciende a las clases exactamente cuando
+sustituir cualquiera de los argumentos por un equivalente deja la clase del resultado intacta. La necesidad sigue de aplicar una función a entradas iguales.
+La suficiencia se prueba definiendo el resultado con representantes cualesquiera.
+
+\y{639.7}
+
+Por ejemplo, $x^2$ permite continuar bajo $x\mapsto-x$. Si se admite sumar dos estados, las parejas $(1, 1)$ y $(-1, 1)$ tienen iguales firmas individuales, pero los
+cuadrados de las sumas son $4$ y $0$. La nueva operación exige recuperar una
+relación de signos.
+
+\nota{776.3}{9.61}{12.1}{\textbf{Fuentes} MF–55. MF–106, §§1–5. G–03, §2. MG–04 ER1, lema 3A.}

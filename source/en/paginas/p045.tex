@@ -1,0 +1,59 @@
+\pagina{45}{VI}{The arithmetic laboratory}{{92}{503.3}}{8}
+
+\titulo{82.3}{How much difference is recovered}
+
+\cuerpo{12.23}{15.9}\y{108}
+
+The arithmetic branch introduced a way of measuring novelty for a fixed question. On returning with it to the tetrahedron, one can separate the fact of having
+the fifth direction available from the time a state takes to adjust to what
+is asked of it.
+
+\cuerpo{11.74}{15.9}\y{176.7}
+
+\tono{verde}{\lb{Proposition 10. Recovery by projection.}} For a query $q$ and closed subspaces $V\subseteq V'$ of a Hilbert space, let $u=q-\Pi_Vq$,
+$Q=\| u\| ^2>0$ and $Q'=\| q-\Pi_{V'}q\| ^2$. If $Z=V'\cap V^{\perp}$, one has
+
+\cuerpo{12.23}{15.9}
+
+\ecu{241}{\eta=\frac{Q-Q'}{Q}=\frac{\| \Pi_Zu\| ^2}{Q}\in[0, 1].}
+
+\y{272.7}
+
+\es{Proof.} The orthogonal sum $V'=V\oplus Z$ gives $u=\Pi_Zu+(q-\Pi_{V'}q)$. It is enough
+to add the squared norms.\fin
+
+\y{309.6}
+
+In the tetrahedron $V=\mathcal{A}$ and $V'=\mathbb{R}^5$. If $\delta\ne0$ the whole residual, of
+squared size $4\delta^2/5$, is recovered. If $\delta=0$ the question was already resolved and the quotient
+is left undefined.
+
+\seccion{377}{14.01}{From one enlargement to a chain}
+
+\y{401.1}
+
+As long as the error is positive, $Q_{k+1}=Q_k(1-\eta_k)$. If some fraction equals one
+there is finite closure. If all are less than one,
+
+\ecu{438.4}{Q_K=Q_0\prod_{k<K}(1-\eta_k), \qquad Q_K\longrightarrow0\quad\iff\quad\sum_k\eta_k=\infty.}
+
+\y{469.7}
+
+Indeed, $-\log(1-x)\ge x$ for $0\le x<1$. If the series of fractions converges, eventually $x=\eta_k\le1/2$ and $-\log(1-x)\le2x$. In that case the logarithmic
+sum is finite and the product keeps a positive value.
+
+\seccion{537}{14.01}{What a prime inherits}
+
+\y{561.1}
+
+In $L^2((0, \infty), \mathrm{d}t/t^2)$, let $\chi=\mathbf{1}_{[1,\infty)}$, $e_d(t)=\{t/d\}$ the fractional part and
+$V(S)=\text{span}\{e_d\colon d\mid\prod_{p\in S}p\}$. With $S$ a finite set of primes and $p\notin S$, the
+copy $T_pV(S)$ is incorporated, where $T_pf(t)=f(t/p)$. Each new divisor is $pd$ and the change
+$t=ps$ gives $\|T_pf\|^2=\| f\| ^2/p$.
+
+\y{634.2}
+
+It remains to be seen whether inheriting one divisor always helps to recover the next.
+
+\nota{763.8}{9.61}{12.5}{\textbf{Sources} T.1–HC v2.3, §§3, 6 and 11. Note MG–04, §1. MG–04 ER1, §§1 and 8. The empty set
+includes the divisor 1.}

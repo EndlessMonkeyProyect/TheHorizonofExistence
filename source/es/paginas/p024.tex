@@ -1,0 +1,67 @@
+\pagina{24}{IV}{La geometría de la quinta referencia}{{104.4}{490.9}}{8}
+
+\titulo{82.3}{Cuatro esferas y el lugar de la quinta}
+
+\cuerpo{11.5}{15}\y{108.1}
+
+Tres centros no alineados definen un plano. Si una posición exterior al plano
+satisface tres distancias dadas, su reflejo en ese plano también las satisface.
+Una cuarta referencia fuera del plano puede resolver la ambigüedad.
+
+\y{157.7}
+
+\tono{verde}{\lb{Proposición 5. Localización.}} Dados cuatro puntos afínmente independientes $p_1, \ldots, p_4$ en $\mathbb{R}^3$ y distancias $d_i\ge0$, hay a lo sumo una posición $x$
+con $\| x-p_i\| =d_i$. Restar el cuadrado de la primera ecuación de las otras tres
+da
+
+\ecu{220.7}{2(p_i-p_1)\cdot x=\| p_i\| ^2-\| p_1\| ^2+d_1^2-d_i^2\qquad(i=2, 3, 4).}
+
+\y{238.7}
+
+Las tres filas son independientes. La solución lineal es única y existe una solución geométrica si y solo si esa candidata verifica además la primera distancia.
+
+\seccion{278.6}{13.17}{El tetraedro regular}
+
+\y{298.4}
+
+Para una arista $a>0$, póngase $t=a/(2\sqrt{2})$ y $p_i=ts_i$, donde los cuatro vectores $s_i$ son las filas de la siguiente matriz. El signo de la tercera coordenada
+es el producto de los dos primeros signos.
+
+\figura{346}{108}{p024.pdf}
+
+\ecu[88.9]{386.2}{S=\begin{pmatrix}1&1&1\\1&-1&-1\\-1&1&-1\\-1&-1&1\end{pmatrix},\quad S^{\mathsf{T}}S=4I.}
+
+\ecu[88.9]{439.9}{\sum_ip_i=0, \qquad\sum_ip_ip_i^{\mathsf{T}}=\frac{a^2}{2}I.}
+
+\nota{476.9}{9.63}{12.6}{\textbf{Figura 4.} Proyección esquemática de los cuatro vértices y su centro. Las distancias se calculan en tres dimensiones mediante las coordenadas indicadas.}
+
+\y{509.3}
+
+Dos filas difieren en dos signos y la distancia al centro cumple $d^2=3t^2=
+3a^2/8$. Si las cuatro esferas tangentes tienen radio $r=a/2$, una esfera central
+tangente a ellas satisface $r_5+r=d$. Por tanto,
+
+\ecu{559.3}{r_5/r=\sqrt{6}/2-1.}
+
+\seccion{589.4}{13.17}{Dos lugares para el cuarto vértice}
+
+\y{609.3}
+
+Fijemos solo una cara del tetraedro. Su centro dista $a/\sqrt{3}$ de cada esquina. El
+cuarto vértice debe quedar sobre la perpendicular por ese centro. Su altura
+con signo satisface
+
+\ecu{659.3}{h^2+a^2/3=a^2, \qquad h=\pm a\sqrt{2/3}.}
+
+\cuerpo{11.5}{14.9}\y{679.5}
+
+Las seis distancias están determinadas y todavía caben dos ubicaciones. Si se
+elige una normal orientada a la cara, el signo de la altura permite distinguirlas.
+Esta vez la incertidumbre de sentido se puede señalar en el espacio.
+
+\cuerpo{11.5}{15}\y{729.1}
+
+Una vez elegido el cuarto vértice, el centro queda fijado. ¿Queda fijado también el valor que se leerá allí?
+
+\nota{764.6}{9.03}{11.7}{\textbf{Fuentes} T.1–HC, §1. G–03, proposición 7. MG integrado, §5. \es{De la indefinición a la singularidad},
+§4.}

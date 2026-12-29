@@ -1,0 +1,64 @@
+\pagina{38}{V}{La organización de la materia}{{92}{503.3}}{8}
+
+\titulo{82.3}{El error de dar una sola respuesta}
+
+\entrada[tinta]{109.9}{14.12}{17.8}{Si dos estados reciben la misma firma, ¿qué precisión se pierde al asignarles
+un único valor?}
+
+\cuerpo{12.23}{15.9}\y{150.9}
+
+Sean $X$ una muestra finita y no vacía, $\Phi$ la firma conservada y $g(x)$ la cantidad
+real que se quiere estimar. Entre los estados de la fibra $y$, llámense $a_y$ y $b_y$ al
+menor y al mayor valor de $g$.
+
+\cuerpo{11.74}{15.9}\y{203.7}
+
+\tono{verde}{\lb{Proposición. Error uniforme mínimo.}} Entre todas las reglas deterministas $f$
+que leen solo la firma, el menor error absoluto en el peor caso es
+
+\ecu{241.1}{\min_f\max_{x\in X}|g(x)-f(\Phi(x))|=\tfrac{1}{2}\max_{y\in\Phi(X)}(b_y-a_y).}
+
+\cuerpo{12.23}{15.9}\y{274}
+
+\es{Demostración.} Si la regla entrega $v$ para la fibra $y$, entonces
+
+\ecu{295.4}{b_y-a_y\le|b_y-v|+|v-a_y|\le2\max\{|b_y-v|, |v-a_y|\}.}
+
+\y{316.9}
+
+Elegir $v=(a_y+b_y)/2$ alcanza la cota en los dos extremos y deja los valores
+intermedios dentro de ella. Se elige ese punto en cada fibra.\fin
+
+\seccion{368.3}{14.01}{Dos bariones con una misma firma}
+
+\y{392.4}
+
+Al conservar únicamente el inventario de sabores, los dos estados de la p. \pr{37}
+comparten una fibra. Con los valores centrales de E7, el mejor valor común
+para este par es $1154{,}1625$ MeV.
+
+\figura{450}{92}{p038.pdf}
+
+\nota{547.2}{10.25}{12.9}{Energías de reposo en MeV. El punto medio minimiza el mayor de los dos errores.}
+
+\y{568.2}
+
+Toda teoría que lea solo ese inventario se desvía al menos $38{,}4795$ MeV en
+uno de los dos estados. La fórmula de MG–02 da $1232{,}913$ MeV, con un error
+máximo de $117{,}230$ MeV. El punto medio alcanza la cota.
+
+\seccion{635.6}{14.01}{Cuándo hace falta otra distinción}
+
+\y{659.7}
+
+Para un error permitido inferior a la cota es preciso separar los dos estados.
+Si se conocen ambos valores, un bit basta para indicar cuál recuperar. El problema físico consiste en derivar la energía a partir de la organización de cada
+estado. La cromodinámica en el retículo lo hace desde tres datos (p. \pr{131}).
+
+\y{725.9}
+
+El inventario deja abierta la identidad del estado. ¿Qué permite que un estado
+se sostenga?
+
+\nota{763.8}{9.61}{12.5}{\textbf{Fuentes} Teorema 3, p. \pr{15}. Anexo B, MG–02. E7, tablas de bariones del PDG 2024, pp. 21 y 28.
+La separación tabulada es $76{,}959\pm0{,}023$ MeV. La cota se refiere a los valores centrales.}

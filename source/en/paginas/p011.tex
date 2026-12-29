@@ -1,0 +1,68 @@
+\pagina{11}{II}{The logic of distinction}{{92}{503.3}}{8}
+
+\titulo{82.3}{The minimal difference}
+
+\cuerpo{12.23}{15.9}\y{108}
+
+In the pair on p. \pr{8} there are two occurrences and a single class for the reading of
+identity. The question of provenance admits two answers. On incorporating a mark that distinguishes them, two classes appear. The difference becomes
+informative when it can be recovered.
+
+\y{176.7}
+
+\tono{verde}{\lb{Definition.}} Given a set $X\ne\varnothing$ and a family of queries $\mathcal{C}$, each $c\in
+\mathcal{C}$ returns $q_c(x)$. The family of answers $\Phi(x)=(q_c(x))_{c\in\mathcal{C}}$ is called the \es{signature}.
+Equality of signatures defines an equivalence. The class of $x$ gathers the realizations still compatible with what is known of it.
+
+\y{245.4}
+
+\tono{verde}{\lb{Proposition 1. A binary comparison.}} Suppose there are $N$ classes, with
+$N$ finite. If a binary query splits $s$ of them in two, the new number of
+classes and the increase in distinguishing capacity are
+
+\ecu{298.7}{N'=N+s, \qquad\nu=\log_2(N'/N)=\log_2(1+s/N)\in[0, 1].}
+
+\y{325.3}
+
+\es{Proof.} Each class contributes one joint answer if it stays whole
+and two if it is divided. Add $N-s+2s$ possibilities and use $0\le s\le N$.\fin
+
+\y{362.2}
+
+It is possible for only one of three classes to divide. The query has two outputs
+and the global gain is $\log_2(4/3)$. One bit expresses the maximum capacity of this
+binary operation. The count refers to distinguishable classes and does without
+probabilities.
+
+\seccion{445.4}{14.01}{To ask and to resolve}
+
+\y{469.5}
+
+Adding a query refines the classes. Incorporating the fact that $x\in Y$
+restricts the realizations to $X'=X\cap Y$. For the same family of queries,
+the classes of $X'$ are the non-empty intersections with the previous classes. Their
+number can decrease. If $X'$ is empty the conditions are incompatible.
+
+\y{538.3}
+
+These two operations can occur in one and the same event. The first makes
+a difference expressible. The second excludes answers. A resolved difference can still be necessary to sustain the result of the comparison.
+
+\y{607}
+
+\lb{A transition in two operations.} If the event enables the questions $D$ and
+requires $Y$, the new organization of the answers is
+
+\ecu{644.3}{K'=(X\cap Y)/\sim_{\mathcal{C}\cup D}.}
+
+\y{665.8}
+
+The expression describes how the record is updated. The dynamics must determine which event takes place.
+
+\y{700.2}
+
+An answer can be sufficient now and cease to be so when the state
+changes. What would have to be preserved?
+
+\nota{763.8}{9.61}{12.5}{\textbf{Sources} MF–55, §§1–7. Ontología canónica ampliada, §§1–7. The logarithm counts distinguishing
+capacity in the finite model.}

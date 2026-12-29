@@ -1,0 +1,68 @@
+\pagina{11}{II}{Lógica de la distinción}{{92}{503.3}}{8}
+
+\titulo{82.3}{La diferencia mínima}
+
+\cuerpo{12.23}{15.9}\y{108}
+
+En el par de la p. \pr{8} hay dos ocurrencias y una sola clase para la lectura de
+identidad. La pregunta por la procedencia admite dos respuestas. Al incorporar una marca que las distinga aparecen dos clases. La diferencia se hace
+informativa cuando puede recuperarse.
+
+\y{176.7}
+
+\tono{verde}{\lb{Definición.}} Dados un conjunto $X\ne\varnothing$ y una familia de consultas $\mathcal{C}$, cada $c\in
+\mathcal{C}$ devuelve $q_c(x)$. Se llama \es{firma} a la familia de respuestas $\Phi(x)=(q_c(x))_{c\in\mathcal{C}}$.
+La igualdad de firmas define una equivalencia. La clase de $x$ reúne las realizaciones aún compatibles con lo que se conoce de él.
+
+\y{245.4}
+
+\tono{verde}{\lb{Proposición 1. Una comparación binaria.}} Supóngase que hay $N$ clases, con
+$N$ finito. Si una consulta binaria separa $s$ de ellas en dos, el nuevo número de
+clases y el aumento de capacidad distintiva son
+
+\ecu{298.7}{N'=N+s, \qquad\nu=\log_2(N'/N)=\log_2(1+s/N)\in[0, 1].}
+
+\y{325.3}
+
+\es{Demostración.} Cada clase aporta una respuesta conjunta si permanece entera
+y dos si se divide. Se suman $N-s+2s$ posibilidades y se usa $0\le s\le N$.\fin
+
+\y{362.2}
+
+Es posible que solo una de tres clases se divida. La consulta tiene dos salidas
+y la ganancia global es $\log_2(4/3)$. Un bit expresa la capacidad máxima de esta
+operación binaria. La cuenta se refiere a clases distinguibles y prescinde de
+probabilidades.
+
+\seccion{445.4}{14.01}{Preguntar $\mathbf{y}$ resolver}
+
+\y{469.5}
+
+Agregar una consulta refina las clases. Incorporar el hecho de que $x\in Y$
+restringe las realizaciones a $X'=X\cap Y$. Para la misma familia de consultas,
+las clases de $X'$ son las intersecciones no vacías con las clases anteriores. Su
+cantidad puede disminuir. Si $X'$ es vacío las condiciones son incompatibles.
+
+\y{538.3}
+
+Estas dos operaciones pueden darse en un mismo evento. La primera hace
+expresable una diferencia. La segunda excluye respuestas. Una diferencia resuelta puede seguir siendo necesaria para sostener el resultado de la comparación.
+
+\y{607}
+
+\lb{Una transición en dos operaciones.} Si el evento habilita las preguntas $D$ y
+exige $Y$, la nueva organización de las respuestas es
+
+\ecu{644.3}{K'=(X\cap Y)/\sim_{\mathcal{C}\cup D}.}
+
+\y{665.8}
+
+La expresión describe cómo se actualiza el registro. La dinámica deberá determinar qué evento tiene lugar.
+
+\y{700.2}
+
+Una respuesta puede ser suficiente ahora y dejar de serlo cuando el estado
+cambia. ¿Qué tendría que conservarse?
+
+\nota{763.8}{9.61}{12.5}{\textbf{Fuentes} MF–55, §§1–7. Ontología canónica ampliada, §§1–7. El logaritmo cuenta capacidad de
+distinción en el modelo finito.}

@@ -1,0 +1,62 @@
+\pagina{132}{}{Nota final}{{92}{503.3}}{6}
+
+\titulo{76.9}{El signo que conserva el par}
+
+\entrada[tinta]{102.1}{13.55}{16.4}{Si cada expresión aporta la mitad, ¿por qué una comparación puede recoger
+el peso entero y la otra quedar en cero?}
+
+\cuerpo{11.55}{14.6}\y{142.2}
+
+Las parejas $(1, 1)/\sqrt{2}$ y $(1, -1)/\sqrt{2}$ tienen los mismos pesos individuales. Al sumar
+sus componentes, en la primera se refuerzan y en la segunda se cancelan. La
+diferencia entre ambas se pierde si se eleva cada entrada al cuadrado antes de
+compararlas.
+
+\seccion{212.1}{13.6}{Proposición. Dos lecturas del intercambio}
+
+\y{231.8}
+
+Sean $a, b\in\mathbb{C}$ dos amplitudes y $J(a, b)=(b, a)$ el intercambio de la p. \pr{8}. Se busca
+una transformación lineal sobre los complejos $U$ que conserve el peso $|a|^2+|b|^2$ de
+todo par. Se exige que al intercambiar las entradas la primera salida se conserve y
+la segunda cambie de signo.
+
+\ecu{293.4}{UJ=\operatorname{diag}(1, -1)U.}
+
+\y{311}
+
+Salvo una fase constante en cada salida, las dos lecturas son
+
+\ecu{332.6}{C=\frac{a+b}{\sqrt{2}}, \qquad D=\frac{a-b}{\sqrt{2}}.}
+
+\y{356.8}
+
+\lb{Demostración.} La condición de intercambio obliga a que las filas de $U$ sean
+$(u, u)$ y $(v, -v)$. Conservar la norma para todo par implica $U^*U=I$. Como la
+matriz es cuadrada, también $UU^*=I$. Cada fila tiene norma uno, de modo que
+$|u|=|v|=1/\sqrt{2}$. Recíprocamente, esas filas son ortogonales y cumplen ambas
+condiciones.\fin
+
+\seccion{441.4}{13.6}{La relación que sobrevive al cuadrado}
+
+\y{461}
+
+Al desarrollar los dos cuadrados se obtiene
+
+\ecu{478.7}{|C|^2+|D|^2=|a|^2+|b|^2, \qquad|C|^2-|D|^2=2\operatorname{Re}(a\bar{b}).}
+
+\cuerpo{11.55}{14.7}\y{496.3}
+
+Invertir simultáneamente ambos signos conserva los pesos de salida. Invertir uno
+solo los intercambia. Si $a=1/\sqrt{2}$ y $b=e^{i\phi}/\sqrt{2}$, el reparto depende de la fase
+relativa.
+
+\ecu{543.3}{|C|^2=\cos^2(\phi/2), \qquad|D|^2=\sin^2(\phi/2).}
+
+\figura{558}{92}{p132.pdf}
+
+\nota{664}{9.52}{12.3}{Pesos calculados con dos mitades de entrada. A $90^{\circ}$ ambas salidas pesan lo mismo. La fase relativa
+de las amplitudes y el giro de la p. \pr{22} son magnitudes distintas.}
+
+\nota{699.6}{9.52}{12.3}{\textbf{Enlace con el programa.} Las proyecciones $(I+J)/2$ e $(I-J)/2$ realizan la partición de la p. \pr{23}.
+La p. \pr{133} ensaya una identificación física de sus dos componentes.}

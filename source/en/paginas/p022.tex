@@ -1,0 +1,74 @@
+\pagina{22}{III}{Dimension, scale and time}{{92}{503.3}}{8}
+
+\titulo{82.3}{A rhythm that preserves identity}
+
+\cuerpo{12.23}{15.9}\y{108}
+
+\lb{Reversible model.} For states $x_j\in\mathbb{R}^m$, fixed endpoints and constant $K=K^{\mathsf{T}}$,
+the discrete action adopted is
+
+\ecu{155.4}{S=\tfrac{1}{2}\sum_{j=0}^{N-1}(\|x_{j+1}-x_j\|^2-x_j^{\mathsf{T}}Kx_j).}
+
+\y{187.4}
+
+The derivative with respect to an interior state is $2x_j-x_{j+1}-x_{j-1}-Kx_j$. Setting it
+to zero determines both the next step and the previous one,
+
+\ecu{224.8}{x_{j+1}=(2I-K)x_j-x_{j-1}.}
+
+\cuerpo{11.74}{15.9}\y{255.3}
+
+\tono{verde}{\lb{Proposition 4. Invariant.}} The quantity $I_j=\frac{1}{2}\|x_{j+1}-x_j\|^2+\frac{1}{2}x_j^{\mathsf{T}}Kx_{j+1}$ stays constant. Indeed,
+
+\ecu{292.6}{2(I_j-I_{j-1})=(x_{j+1}-x_{j-1})^{\mathsf{T}}(x_{j+1}-2x_j+x_{j-1}+Kx_j)=0.}
+
+\cuerpo{12.23}{15.9}\y{314.1}
+
+With $u=(x_{j+1}+x_j)/2$ and $w=x_{j+1}-x_j$, one obtains $2I_j=u^{\mathsf{T}}Ku+w^{\mathsf{T}}(I-
+K/4)w$. For $0<K<4I$ the form is positive definite. That is why the trajectories
+remain bounded.
+
+\y{366.9}
+
+In a mode with eigenvalue $k\in(0, 4)$, substituting $e^{ij\theta}$ gives $\cos\theta=1-k/2$. The
+exact return of the nonzero pair of states in $N$ steps requires $N\theta\in2\pi\mathbb{Z}$. With $k=
+1$ it comes back in six steps. A phase incommensurable with the full turn
+produces bounded motion without exact return.
+
+\seccion{450.1}{14.01}{Radius and causality}
+
+\y{474.2}
+
+In the continuous model $\ddot{x}=-\Gamma Gx$, with $\Gamma>0$ and $Gz=\lambda z$, $\lambda>0$, substituting
+$z\cos(\omega t)$ gives
+
+\ecu{511.6}{\omega^2=\Gamma\lambda, \qquad R_{\text{sp}}=\lambda^{-1/2}, \qquad R_{\text{sp}}\omega=\sqrt{\Gamma}.}
+
+\y{533.1}
+
+If a network is updated only with its own data and that of its neighbors, in one step the zone
+of influence grows by at most one edge. By induction, in $j$ steps it reaches at
+most graph distance $j$. For edges of length $\ell$ and step $T$, the bound is $\ell/T$.
+Measuring both scales allows that speed to be compared with that of light.
+
+\seccion{609.1}{12.6}{Orientation as sense of rotation}
+
+\cuerpo{11}{13.3}\y{626.2}
+
+Let $J$ be linear on a finite-dimensional real space. It takes each mode $A$ to another,
+perpendicular one and multiplies its norm by $R>0$, $\langle JA, A\rangle=0$ and $\| JA\| =R\| A\|$.
+
+\y{656.9}
+
+\lb{Proposition. Half turn.} $J^2=-R^2I$. The conditions give $J^{\mathsf{T}}=-J$ and $J^{\mathsf{T}}J=R^2I$,
+so $J^2=-J^{\mathsf{T}}J$.\fin
+
+\y{687.6}
+
+\lb{Author's definition.} Orientation is the sign $\varepsilon=\pm1$ in $J_{\varepsilon}=\varepsilon J$. The two
+senses preserve the norm, the rhythm and the level. The positron shares level 2 and the
+complement 3 of the electron. The antiproton shares level 4, the complement 15 and the
+closure of the proton (p. \pr{39}). P. \pr{36} relates this orientation to charge.
+
+\nota{764.8}{9.52}{12.3}{\textbf{Sources} MF–65 and MF–66 according to MG–01, §10.1. G–03, §4. MG integrado, §4. \es{Matter, Antimatter
+and Dark Matter}, draft of March 2026, P1 and P2. Definition of 24 December.}

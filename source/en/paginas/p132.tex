@@ -1,0 +1,62 @@
+\pagina{132}{}{Closing note}{{92}{503.3}}{6}
+
+\titulo{76.9}{The sign that the pair preserves}
+
+\entrada[tinta]{102.1}{13.55}{16.4}{If each expression contributes half, why can one comparison collect
+the whole weight and the other be left at zero?}
+
+\cuerpo{11.55}{14.6}\y{142.2}
+
+The pairs $(1, 1)/\sqrt{2}$ and $(1, -1)/\sqrt{2}$ have the same individual weights. When
+their components are added, in the first they reinforce each other and in the second they cancel. The
+difference between them is lost if each input is squared before
+they are compared.
+
+\seccion{212.1}{13.6}{Proposition. Two readings of the swap}
+
+\y{231.8}
+
+Let $a, b\in\mathbb{C}$ be two amplitudes and $J(a, b)=(b, a)$ the swap of p. \pr{8}. We seek
+a linear transformation $U$ over the complex numbers that preserves the weight $|a|^2+|b|^2$ of
+every pair. It is required that, on swapping the inputs, the first output is preserved and
+the second changes sign.
+
+\ecu{293.4}{UJ=\operatorname{diag}(1, -1)U.}
+
+\y{311}
+
+Up to a constant phase in each output, the two readings are
+
+\ecu{332.6}{C=\frac{a+b}{\sqrt{2}}, \qquad D=\frac{a-b}{\sqrt{2}}.}
+
+\y{356.8}
+
+\lb{Proof.} The swap condition forces the rows of $U$ to be
+$(u, u)$ and $(v, -v)$. Preserving the norm for every pair implies $U^*U=I$. Since the
+matrix is square, also $UU^*=I$. Each row has norm one, so that
+$|u|=|v|=1/\sqrt{2}$. Conversely, those rows are orthogonal and satisfy both
+conditions.\fin
+
+\seccion{441.4}{13.6}{The relation that survives the square}
+
+\y{461}
+
+Expanding the two squares gives
+
+\ecu{478.7}{|C|^2+|D|^2=|a|^2+|b|^2, \qquad|C|^2-|D|^2=2\operatorname{Re}(a\bar{b}).}
+
+\cuerpo{11.55}{14.7}\y{496.3}
+
+Inverting both signs simultaneously preserves the output weights. Inverting only
+one swaps them. If $a=1/\sqrt{2}$ and $b=e^{i\phi}/\sqrt{2}$, the split depends on the relative
+phase.
+
+\ecu{543.3}{|C|^2=\cos^2(\phi/2), \qquad|D|^2=\sin^2(\phi/2).}
+
+\figura{558}{92}{p132.pdf}
+
+\nota{664}{9.52}{12.3}{Weights calculated with two input halves. At $90^{\circ}$ both outputs weigh the same. The relative phase
+of the amplitudes and the turn of p. \pr{22} are different magnitudes.}
+
+\nota{699.6}{9.52}{12.3}{\textbf{Link with the program.} The projections $(I+J)/2$ and $(I-J)/2$ realize the partition of p. \pr{23}.
+P. \pr{133} tries out a physical identification of its two components.}

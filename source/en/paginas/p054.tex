@@ -1,0 +1,55 @@
+\pagina{54}{VIII}{Field and reference}{{92}{503.3}}{8}
+
+\titulo{82.3}{Ten readings to recover the field}
+
+\cuerpo{12.23}{15.9}\y{108}
+
+\tono{verde}{\lb{Theorem 13. Quadratic reconstruction.}} Let $f(p)=b+g\cdot p+\frac{1}{2}p^{\mathsf{T}}Hp$ in three
+variables, $H=H^{\mathsf{T}}$. To the vertices $ts_i$ of page \pr{24} and the center, add
+the five points
+
+\ecu{159}{te_1, \quad-te_1, \quad te_2, \quad-te_2, \quad te_3,}
+
+\y{178.3}
+
+where $e_j$ are the coordinate vectors and $t>0$. These five points are five of
+the six midpoints of the edges. The ten readings uniquely determine
+all the coefficients. Five additional linear scalar readings are
+the minimum to reconstruct any quadratic from the initial five.
+
+\y{247}
+
+\es{Proof.} The center gives $b$. Let $u_j^{\pm}=f(\pm te_j)$. For $j=1, 2$ the even
+and odd parts are separated by reflection,
+
+\ecu{292.9}{H_{jj}=\frac{u_j^++u_j^{-}-2b}{t^2}, \qquad g_j=\frac{u_j^+-u_j^{-}}{2t}.}
+
+\y{317}
+
+The fifth reading already supplied the trace. Consequently,
+
+\ecu{338.4}{H_{33}=-2\delta/t^2-H_{11}-H_{22}, \qquad g_3=(u_3^+-b-t^2H_{33}/2)/t.}
+
+\y{359.9}
+
+At the four vertices $s_{ij}s_{ik}=s_{il}$ holds for distinct indices $j, k, l$, because the product of the three signs is one. Multiplying the readings of the
+vertices by those signs and adding gives
+
+\ecu{423.1}{k_l=\frac{1}{4t}\sum_{i=1}^4s_{il}f(ts_i)=g_l+tH_{jk}.}
+
+\y{453.5}
+
+The constant and diagonal terms disappear when the signs are added. The
+columns of $S$ are orthogonal, so that the linear component indicated
+remains, with a single mixed term. Hence $H_{jk}=(k_l-g_l)/t$.
+
+\y{506.3}
+
+One constant, three gradient components and six independent components of $H$ have been recovered. The space of quadratics of degree at most
+two has dimension ten. Fewer than ten linear scalar evaluations have a nontrivial kernel by rank and nullity. The construction attains that bound.\fin
+
+\figura{572}{92}{p054.pdf}
+
+\nota{695.9}{10.25}{13.4}{\textbf{Figure 8.} The value at $-te_3$ can be reserved as a check. It must equal $2b+t^2H_{33}-u_3^+$. The
+test assumes exact data. With noise, the discrepancy at the reserved point provides
+a check of the reconstruction.}

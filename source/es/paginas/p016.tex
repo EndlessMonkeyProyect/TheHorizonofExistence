@@ -1,0 +1,52 @@
+\pagina{16}{II}{Lógica de la distinción}{{116.5}{478.8}}{8}
+
+\titulo{82.3}{Una imagen, dos, cuatro}
+
+\entrada[tinta]{109.8}{12.44}{15.7}{En la caja de espejos se puede seguir la procedencia de cada lectura. Varias
+lecturas de una escala corresponden a una sola de otra escala.}
+
+\cuerpo{10.77}{14}\y{146}
+
+Fijada una posición desplegada $x$, se compara su plegado en recintos de longitud $L$, $2L$ y $4L$. Cada cifra del dibujo es una lectura posible. Las líneas se
+siguen hacia la derecha para recuperar lo heredado y hacia la izquierda para
+examinar las alternativas.
+
+\figura{208}{92}{p016.pdf}
+
+\nota{346.7}{9.03}{11.4}{La posición $x=9/4$ da las lecturas $9/4$, $7/4$ y $1/4$ al plegar en recintos de $4$, $2$ y $1$.}
+
+\cuerpo{10.34}{14}\y{365.2}
+
+\tono{verde}{\lb{Proposición. Herencia del plegado.}} Si $u=\phi_L(x)$, el conjunto de lecturas
+posibles en un recinto de longitud doble es
+
+\ecu{398.1}{\{\phi_{2L}(z)\colon\phi_L(z)=u\}=\{u, \ 2L-u\}.}
+
+\cuerpo{10.77}{14}\y{417}
+
+En particular, $\phi_L(\phi_{2L}(x))=\phi_L(x)$.
+
+\y{435.5}
+
+\es{Demostración.} Todas las posiciones compatibles son $2kL\pm u$, con $k$ entero. El
+plegado de longitud $2L$ tiene período $4L$ y es par. Para $k$ par devuelve $u$ y
+para $k$ impar devuelve $2L-u$. Las dos lecturas se pliegan a $u$ en el recinto
+inicial.\fin
+
+\y{496}
+
+Para $0<u<L$, ambas lecturas son interiores y distintas. Cada una admite a
+su vez dos lecturas al duplicar el recinto. Las ramas de padres distintos quedan separadas porque el plegado recupera un único padre. Por inducción, en
+$2^nL$ hay $2^n$ lecturas posibles. Distinguirlas exige exactamente $n$ bits de longitud fija.
+
+\seccion{594.1}{12.6}{La tercera dirección}
+
+\cuerpo{10.85}{14.4}\y{612.3}
+
+En una sola dirección, para $0<u<L$, las dos lecturas ocupan lugares
+distintos. El cubo tiene tres direcciones y un espejo perpendicular a cada una.
+Cuando los tres espejos pasan por el centro de una figura, la figura y su reflejo
+se sobreponen. La p. \pr{18} desarrolla ese caso con dos tetraedros.
+
+\nota{754.4}{8.46}{10.9}{\textbf{Fuentes} Deducción para esta edición a partir de O59, \es{Laboratorio del cubo de espejos}, §4, y el
+teorema 3. Las cifras representan lecturas de posición. El despliegue ideal contiene infinitas imágenes virtuales.}

@@ -1,0 +1,68 @@
+\pagina{55}{VIII}{Campo y referencia}{{92}{503.3}}{8}
+
+\titulo{82.3}{Del polinomio a un campo que varía}
+
+\cuerpo{12.23}{15.9}\y{108}
+
+La reconstrucción anterior se aplica en coordenadas locales a $f(p)=\Phi(x+p)$.
+Denótese por $H_t$ la matriz que devuelve. Alrededor de un punto regular, una
+función de clase $C^4$ es la suma de su polinomio de Taylor de grado tres y un
+
+\y{157.2}
+
+resto $O(\| p\| ^4)$. Cada entrada de $H_t$ es una combinación lineal de valores de $f$
+dividida por $t^2$, con coeficientes independientes de $t$.
+
+\y{194.1}
+
+Por el teorema 13, los términos hasta grado dos se recuperan exactamente. El
+término cúbico aporta una matriz $tD$, que cambia de signo al invertir los diez
+puntos respecto del centro. El resto aporta $O(t^2)$. Por tanto,
+
+\ecu{247.4}{H_t=H_{\Phi}+tD+O(t^2), \qquad\widehat{H}_t=\tfrac{1}{2}(H_t+H_{-t})=H_{\Phi}+O(t^2).}
+
+\y{268.8}
+
+La inversión añade cuatro esquinas opuestas y el punto medio que faltaba.
+Son quince posiciones distintas en total, incluido el centro.
+
+\seccion{320.3}{14.01}{Ensayo numérico sin datos experimentales}
+
+\y{344.4}
+
+Se eligieron unidades $GM=r=1$, con $x=(2, 3, 6)/7$. Para una matriz
+aproximada $A$ se mide $\| A-H_{\Phi}\| _F/\| H_{\Phi}\| _F$. La norma de Frobenius suma los
+cuadrados de todas las entradas y extrae la raíz. De los tres autovalores se
+deduce $\| H_{\Phi}\| _F=\sqrt{6}GM/r^3$.
+
+\tabla{416.7}{92}{10.2}{15.3}{3.3}{3.7}{@{}w{r}{21.3bp}@{\hspace{47bp}}w{r}{94.3bp}@{\hspace{47bp}}w{r}{94.3bp}@{\hspace{47bp}}w{r}{60.2bp}@{}}{%
+\cb{$t/r$} & \cb{Error con 10 puntos} & \cb{Error con 15 puntos} & \cb{$r^3\|\widehat{H}_t\|_F/\sqrt{6}$} \\\midrule
+$1/10$ & $0{,}163999$ & $0{,}0167391$ & $1{,}002426$ \\
+$1/20$ & $0{,}082990$ & $0{,}0042494$ & $1{,}000595$ \\
+$1/40$ & $0{,}041760$ & $0{,}0010663$ & $1{,}000148$ \\
+$1/80$ & $0{,}020949$ & $0{,}0002668$ & $1{,}000037$ \\}
+
+\y{536}
+
+La última columna recupera un parámetro conocido de la simulación. En una
+medición se establecen de manera independiente la distancia, el régimen puntual y la comparabilidad de las lecturas de potencial.
+
+\y{583.7}
+
+Un error máximo $\varepsilon$ por lectura se amplifica a lo sumo como $C\varepsilon/t^2$, por las
+fórmulas lineales. Reducir $t$ indefinidamente con ruido fijo puede empeorar
+la estimación.
+
+\y{636.5}
+
+\lb{Un control de la hipótesis puntual.} Una vez medido el tensor completo, la
+traza nula es solo el primer requisito. El modelo exige además dos autovalores iguales y un tercero de signo contrario y magnitud doble. El ejemplo
+$\operatorname{diag}(1, 0, -1)$ pasa la prueba de la traza y falla esta segunda condición.
+
+\y{702.7}
+
+El campo permite estimar la masa que lo genera. ¿Es la misma que fija el radio
+propio?
+
+\nota{763.8}{9.61}{12.5}{\textbf{Fuentes} Cálculo de la edición 1.0 reproducido en la 1.1. El verificador incluye seis escalas y 400
+pruebas racionales independientes de la interpolación de la página anterior.}
